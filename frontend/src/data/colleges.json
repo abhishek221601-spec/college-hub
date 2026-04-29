@@ -1,0 +1,6541 @@
+[
+  {
+    "id": 3,
+    "name": "Indian Institute of Technology Madras",
+    "short_name": "IIT Madras",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "established": 1959,
+    "rating": 4.9,
+    "ranking": 1,
+    "description": "Ranked #1 in India, known for research parks and startup ecosystem.",
+    "website": "https://www.iitm.ac.in",
+    "image_url": null,
+    "approved_by": "UGC, AICTE",
+    "campus_size": "617 acres",
+    "logo_emoji": "🏛️",
+    "created_at": "2026-04-29 14:06:14",
+    "min_fees": 400000,
+    "max_fees": 1000000,
+    "latest_avg_package": 27.6,
+    "latest_placement_pct": 95,
+    "review_count": 2,
+    "courses": [
+      {
+        "id": 19,
+        "college_id": 3,
+        "name": "Chemical Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 60,
+        "degree": "B.Tech",
+        "specialization": "CH"
+      },
+      {
+        "id": 18,
+        "college_id": 3,
+        "name": "Civil Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 80,
+        "degree": "B.Tech",
+        "specialization": "CE"
+      },
+      {
+        "id": 15,
+        "college_id": 3,
+        "name": "Computer Science & Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 120,
+        "degree": "B.Tech",
+        "specialization": "CSE"
+      },
+      {
+        "id": 16,
+        "college_id": 3,
+        "name": "Electrical Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 100,
+        "degree": "B.Tech",
+        "specialization": "EE"
+      },
+      {
+        "id": 17,
+        "college_id": 3,
+        "name": "Mechanical Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 100,
+        "degree": "B.Tech",
+        "specialization": "ME"
+      },
+      {
+        "id": 20,
+        "college_id": 3,
+        "name": "M.Tech Computer Science",
+        "duration": "2 years",
+        "fees": 400000,
+        "seats": 50,
+        "degree": "M.Tech",
+        "specialization": "CSE"
+      },
+      {
+        "id": 21,
+        "college_id": 3,
+        "name": "MBA",
+        "duration": "2 years",
+        "fees": 1000000,
+        "seats": 60,
+        "degree": "MBA",
+        "specialization": "Management"
+      }
+    ],
+    "placements": [
+      {
+        "id": 9,
+        "college_id": 3,
+        "year": 2024,
+        "avg_package": 27.6,
+        "highest_package": 125.9,
+        "median_package": 20.7,
+        "placement_pct": 95,
+        "top_recruiters": [
+          "JP Morgan",
+          "Wipro",
+          "McKinsey",
+          "Adobe",
+          "Microsoft"
+        ],
+        "students_placed": 284
+      },
+      {
+        "id": 8,
+        "college_id": 3,
+        "year": 2023,
+        "avg_package": 22.5,
+        "highest_package": 80,
+        "median_package": 16.9,
+        "placement_pct": 91,
+        "top_recruiters": [
+          "Google",
+          "Microsoft",
+          "Flipkart",
+          "Goldman Sachs",
+          "Adobe",
+          "Infosys",
+          "TCS",
+          "McKinsey"
+        ],
+        "students_placed": 272
+      },
+      {
+        "id": 7,
+        "college_id": 3,
+        "year": 2022,
+        "avg_package": 24.2,
+        "highest_package": 62.2,
+        "median_package": 18.2,
+        "placement_pct": 87,
+        "top_recruiters": [
+          "Flipkart",
+          "Google",
+          "Walmart",
+          "Microsoft",
+          "BCG",
+          "TCS",
+          "Meta",
+          "Wipro",
+          "Oracle",
+          "Infosys"
+        ],
+        "students_placed": 261
+      }
+    ],
+    "reviews": [
+      {
+        "id": 7,
+        "college_id": 3,
+        "user_name": "Rahul S.",
+        "rating": 5,
+        "title": "Great college experience",
+        "pros": "Excellent faculty, great campus",
+        "cons": "Hostel food could improve",
+        "comment": "Had an amazing 4 years here. The faculty is supportive and placements are excellent.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 8,
+        "college_id": 3,
+        "user_name": "Priya M.",
+        "rating": 5,
+        "title": "Good academics, average infra",
+        "pros": "Strong academics, good peers",
+        "cons": "Infrastructure needs upgrade",
+        "comment": "Academics are top-notch but infrastructure needs some work.",
+        "created_at": "2026-04-29 14:06:14"
+      }
+    ],
+    "cutoffs": [
+      {
+        "id": 11,
+        "college_id": 3,
+        "exam": "JEE Advanced",
+        "category": "General",
+        "min_rank": 1,
+        "max_rank": 80,
+        "course": "CSE",
+        "year": 2024
+      },
+      {
+        "id": 12,
+        "college_id": 3,
+        "exam": "JEE Advanced",
+        "category": "General",
+        "min_rank": 80,
+        "max_rank": 580,
+        "course": "ECE",
+        "year": 2024
+      },
+      {
+        "id": 13,
+        "college_id": 3,
+        "exam": "JEE Advanced",
+        "category": "General",
+        "min_rank": 580,
+        "max_rank": 1580,
+        "course": "ME",
+        "year": 2024
+      },
+      {
+        "id": 14,
+        "college_id": 3,
+        "exam": "JEE Advanced",
+        "category": "OBC",
+        "min_rank": 1,
+        "max_rank": 380,
+        "course": "CSE",
+        "year": 2024
+      },
+      {
+        "id": 15,
+        "college_id": 3,
+        "exam": "JEE Advanced",
+        "category": "SC",
+        "min_rank": 1,
+        "max_rank": 880,
+        "course": "CSE",
+        "year": 2024
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Indian Institute of Technology Delhi",
+    "short_name": "IIT Delhi",
+    "city": "New Delhi",
+    "state": "Delhi",
+    "type": "Government",
+    "established": 1961,
+    "rating": 4.8,
+    "ranking": 2,
+    "description": "Top-ranked engineering institution in India with world-class research facilities.",
+    "website": "https://home.iitd.ac.in",
+    "image_url": null,
+    "approved_by": "UGC, AICTE",
+    "campus_size": "320 acres",
+    "logo_emoji": "🎓",
+    "created_at": "2026-04-29 14:06:14",
+    "min_fees": 400000,
+    "max_fees": 1000000,
+    "latest_avg_package": 27.1,
+    "latest_placement_pct": 87.5,
+    "review_count": 4,
+    "courses": [
+      {
+        "id": 12,
+        "college_id": 2,
+        "name": "Chemical Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 60,
+        "degree": "B.Tech",
+        "specialization": "CH"
+      },
+      {
+        "id": 11,
+        "college_id": 2,
+        "name": "Civil Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 80,
+        "degree": "B.Tech",
+        "specialization": "CE"
+      },
+      {
+        "id": 8,
+        "college_id": 2,
+        "name": "Computer Science & Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 120,
+        "degree": "B.Tech",
+        "specialization": "CSE"
+      },
+      {
+        "id": 9,
+        "college_id": 2,
+        "name": "Electrical Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 100,
+        "degree": "B.Tech",
+        "specialization": "EE"
+      },
+      {
+        "id": 10,
+        "college_id": 2,
+        "name": "Mechanical Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 100,
+        "degree": "B.Tech",
+        "specialization": "ME"
+      },
+      {
+        "id": 13,
+        "college_id": 2,
+        "name": "M.Tech Computer Science",
+        "duration": "2 years",
+        "fees": 400000,
+        "seats": 50,
+        "degree": "M.Tech",
+        "specialization": "CSE"
+      },
+      {
+        "id": 14,
+        "college_id": 2,
+        "name": "MBA",
+        "duration": "2 years",
+        "fees": 1000000,
+        "seats": 60,
+        "degree": "MBA",
+        "specialization": "Management"
+      }
+    ],
+    "placements": [
+      {
+        "id": 6,
+        "college_id": 2,
+        "year": 2024,
+        "avg_package": 27.1,
+        "highest_package": 144.2,
+        "median_package": 20.3,
+        "placement_pct": 87.5,
+        "top_recruiters": [
+          "JP Morgan",
+          "Meta",
+          "Walmart",
+          "Oracle",
+          "BCG",
+          "Flipkart",
+          "Wipro",
+          "Intel",
+          "Apple",
+          "Cisco",
+          "Deloitte",
+          "Goldman Sachs"
+        ],
+        "students_placed": 262
+      },
+      {
+        "id": 5,
+        "college_id": 2,
+        "year": 2023,
+        "avg_package": 18.5,
+        "highest_package": 74.3,
+        "median_package": 13.9,
+        "placement_pct": 90.8,
+        "top_recruiters": [
+          "TCS",
+          "BCG",
+          "Samsung",
+          "Goldman Sachs",
+          "Deloitte",
+          "Google",
+          "Cisco",
+          "Infosys"
+        ],
+        "students_placed": 272
+      },
+      {
+        "id": 4,
+        "college_id": 2,
+        "year": 2022,
+        "avg_package": 26.3,
+        "highest_package": 113.7,
+        "median_package": 19.7,
+        "placement_pct": 99.5,
+        "top_recruiters": [
+          "Apple",
+          "Intel",
+          "Amazon",
+          "Adobe",
+          "TCS",
+          "Flipkart",
+          "JP Morgan"
+        ],
+        "students_placed": 298
+      }
+    ],
+    "reviews": [
+      {
+        "id": 3,
+        "college_id": 2,
+        "user_name": "Rahul S.",
+        "rating": 5,
+        "title": "Great college experience",
+        "pros": "Excellent faculty, great campus",
+        "cons": "Hostel food could improve",
+        "comment": "Had an amazing 4 years here. The faculty is supportive and placements are excellent.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 4,
+        "college_id": 2,
+        "user_name": "Priya M.",
+        "rating": 5,
+        "title": "Good academics, average infra",
+        "pros": "Strong academics, good peers",
+        "cons": "Infrastructure needs upgrade",
+        "comment": "Academics are top-notch but infrastructure needs some work.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 5,
+        "college_id": 2,
+        "user_name": "Arjun K.",
+        "rating": 5,
+        "title": "Wonderful campus life",
+        "pros": "Beautiful campus, active clubs",
+        "cons": "City is a bit remote",
+        "comment": "The campus life is vibrant with many cultural and tech fests.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 6,
+        "college_id": 2,
+        "user_name": "Sneha R.",
+        "rating": 4,
+        "title": "Placement powerhouse",
+        "pros": "Amazing placements, strong alumni",
+        "cons": "High pressure environment",
+        "comment": "If you want great placements, this is the place to be.",
+        "created_at": "2026-04-29 14:06:14"
+      }
+    ],
+    "cutoffs": [
+      {
+        "id": 6,
+        "college_id": 2,
+        "exam": "JEE Advanced",
+        "category": "General",
+        "min_rank": 1,
+        "max_rank": 160,
+        "course": "CSE",
+        "year": 2024
+      },
+      {
+        "id": 7,
+        "college_id": 2,
+        "exam": "JEE Advanced",
+        "category": "General",
+        "min_rank": 160,
+        "max_rank": 660,
+        "course": "ECE",
+        "year": 2024
+      },
+      {
+        "id": 8,
+        "college_id": 2,
+        "exam": "JEE Advanced",
+        "category": "General",
+        "min_rank": 660,
+        "max_rank": 1660,
+        "course": "ME",
+        "year": 2024
+      },
+      {
+        "id": 9,
+        "college_id": 2,
+        "exam": "JEE Advanced",
+        "category": "OBC",
+        "min_rank": 1,
+        "max_rank": 460,
+        "course": "CSE",
+        "year": 2024
+      },
+      {
+        "id": 10,
+        "college_id": 2,
+        "exam": "JEE Advanced",
+        "category": "SC",
+        "min_rank": 1,
+        "max_rank": 960,
+        "course": "CSE",
+        "year": 2024
+      }
+    ]
+  },
+  {
+    "id": 1,
+    "name": "Indian Institute of Technology Bombay",
+    "short_name": "IIT Bombay",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "type": "Government",
+    "established": 1958,
+    "rating": 4.9,
+    "ranking": 3,
+    "description": "Premier engineering institute known for excellence in research and innovation.",
+    "website": "https://www.iitb.ac.in",
+    "image_url": null,
+    "approved_by": "UGC, AICTE",
+    "campus_size": "550 acres",
+    "logo_emoji": "🏛️",
+    "created_at": "2026-04-29 14:06:14",
+    "min_fees": 400000,
+    "max_fees": 1000000,
+    "latest_avg_package": 19.3,
+    "latest_placement_pct": 91.5,
+    "review_count": 2,
+    "courses": [
+      {
+        "id": 5,
+        "college_id": 1,
+        "name": "Chemical Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 60,
+        "degree": "B.Tech",
+        "specialization": "CH"
+      },
+      {
+        "id": 4,
+        "college_id": 1,
+        "name": "Civil Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 80,
+        "degree": "B.Tech",
+        "specialization": "CE"
+      },
+      {
+        "id": 1,
+        "college_id": 1,
+        "name": "Computer Science & Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 120,
+        "degree": "B.Tech",
+        "specialization": "CSE"
+      },
+      {
+        "id": 2,
+        "college_id": 1,
+        "name": "Electrical Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 100,
+        "degree": "B.Tech",
+        "specialization": "EE"
+      },
+      {
+        "id": 3,
+        "college_id": 1,
+        "name": "Mechanical Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 100,
+        "degree": "B.Tech",
+        "specialization": "ME"
+      },
+      {
+        "id": 6,
+        "college_id": 1,
+        "name": "M.Tech Computer Science",
+        "duration": "2 years",
+        "fees": 400000,
+        "seats": 50,
+        "degree": "M.Tech",
+        "specialization": "CSE"
+      },
+      {
+        "id": 7,
+        "college_id": 1,
+        "name": "MBA",
+        "duration": "2 years",
+        "fees": 1000000,
+        "seats": 60,
+        "degree": "MBA",
+        "specialization": "Management"
+      }
+    ],
+    "placements": [
+      {
+        "id": 3,
+        "college_id": 1,
+        "year": 2024,
+        "avg_package": 19.3,
+        "highest_package": 105.8,
+        "median_package": 14.5,
+        "placement_pct": 91.5,
+        "top_recruiters": [
+          "Amazon",
+          "Apple",
+          "JP Morgan",
+          "Deloitte",
+          "Infosys",
+          "Meta",
+          "Goldman Sachs",
+          "Flipkart",
+          "TCS",
+          "BCG"
+        ],
+        "students_placed": 274
+      },
+      {
+        "id": 2,
+        "college_id": 1,
+        "year": 2023,
+        "avg_package": 23.9,
+        "highest_package": 65.5,
+        "median_package": 17.9,
+        "placement_pct": 87.7,
+        "top_recruiters": [
+          "Microsoft",
+          "Meta",
+          "Apple",
+          "Adobe",
+          "Oracle",
+          "Samsung",
+          "Deloitte",
+          "Cisco",
+          "Google",
+          "BCG"
+        ],
+        "students_placed": 263
+      },
+      {
+        "id": 1,
+        "college_id": 1,
+        "year": 2022,
+        "avg_package": 20.6,
+        "highest_package": 97.7,
+        "median_package": 15.5,
+        "placement_pct": 97.4,
+        "top_recruiters": [
+          "Flipkart",
+          "Infosys",
+          "Oracle",
+          "Google",
+          "Microsoft",
+          "Cisco",
+          "McKinsey",
+          "JP Morgan",
+          "Apple",
+          "Deloitte"
+        ],
+        "students_placed": 292
+      }
+    ],
+    "reviews": [
+      {
+        "id": 1,
+        "college_id": 1,
+        "user_name": "Rahul S.",
+        "rating": 5,
+        "title": "Great college experience",
+        "pros": "Excellent faculty, great campus",
+        "cons": "Hostel food could improve",
+        "comment": "Had an amazing 4 years here. The faculty is supportive and placements are excellent.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 2,
+        "college_id": 1,
+        "user_name": "Priya M.",
+        "rating": 5,
+        "title": "Good academics, average infra",
+        "pros": "Strong academics, good peers",
+        "cons": "Infrastructure needs upgrade",
+        "comment": "Academics are top-notch but infrastructure needs some work.",
+        "created_at": "2026-04-29 14:06:14"
+      }
+    ],
+    "cutoffs": [
+      {
+        "id": 1,
+        "college_id": 1,
+        "exam": "JEE Advanced",
+        "category": "General",
+        "min_rank": 1,
+        "max_rank": 240,
+        "course": "CSE",
+        "year": 2024
+      },
+      {
+        "id": 2,
+        "college_id": 1,
+        "exam": "JEE Advanced",
+        "category": "General",
+        "min_rank": 240,
+        "max_rank": 740,
+        "course": "ECE",
+        "year": 2024
+      },
+      {
+        "id": 3,
+        "college_id": 1,
+        "exam": "JEE Advanced",
+        "category": "General",
+        "min_rank": 740,
+        "max_rank": 1740,
+        "course": "ME",
+        "year": 2024
+      },
+      {
+        "id": 4,
+        "college_id": 1,
+        "exam": "JEE Advanced",
+        "category": "OBC",
+        "min_rank": 1,
+        "max_rank": 540,
+        "course": "CSE",
+        "year": 2024
+      },
+      {
+        "id": 5,
+        "college_id": 1,
+        "exam": "JEE Advanced",
+        "category": "SC",
+        "min_rank": 1,
+        "max_rank": 1040,
+        "course": "CSE",
+        "year": 2024
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Indian Institute of Technology Kanpur",
+    "short_name": "IIT Kanpur",
+    "city": "Kanpur",
+    "state": "Uttar Pradesh",
+    "type": "Government",
+    "established": 1959,
+    "rating": 4.7,
+    "ranking": 4,
+    "description": "Excellence in aerospace engineering and computer science.",
+    "website": "https://www.iitk.ac.in",
+    "image_url": null,
+    "approved_by": "UGC, AICTE",
+    "campus_size": "1055 acres",
+    "logo_emoji": "🎓",
+    "created_at": "2026-04-29 14:06:14",
+    "min_fees": 400000,
+    "max_fees": 1000000,
+    "latest_avg_package": 22.4,
+    "latest_placement_pct": 90.7,
+    "review_count": 2,
+    "courses": [
+      {
+        "id": 26,
+        "college_id": 4,
+        "name": "Chemical Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 60,
+        "degree": "B.Tech",
+        "specialization": "CH"
+      },
+      {
+        "id": 25,
+        "college_id": 4,
+        "name": "Civil Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 80,
+        "degree": "B.Tech",
+        "specialization": "CE"
+      },
+      {
+        "id": 22,
+        "college_id": 4,
+        "name": "Computer Science & Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 120,
+        "degree": "B.Tech",
+        "specialization": "CSE"
+      },
+      {
+        "id": 23,
+        "college_id": 4,
+        "name": "Electrical Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 100,
+        "degree": "B.Tech",
+        "specialization": "EE"
+      },
+      {
+        "id": 24,
+        "college_id": 4,
+        "name": "Mechanical Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 100,
+        "degree": "B.Tech",
+        "specialization": "ME"
+      },
+      {
+        "id": 27,
+        "college_id": 4,
+        "name": "M.Tech Computer Science",
+        "duration": "2 years",
+        "fees": 400000,
+        "seats": 50,
+        "degree": "M.Tech",
+        "specialization": "CSE"
+      },
+      {
+        "id": 28,
+        "college_id": 4,
+        "name": "MBA",
+        "duration": "2 years",
+        "fees": 1000000,
+        "seats": 60,
+        "degree": "MBA",
+        "specialization": "Management"
+      }
+    ],
+    "placements": [
+      {
+        "id": 12,
+        "college_id": 4,
+        "year": 2024,
+        "avg_package": 22.4,
+        "highest_package": 108.1,
+        "median_package": 16.8,
+        "placement_pct": 90.7,
+        "top_recruiters": [
+          "Microsoft",
+          "Meta",
+          "Goldman Sachs",
+          "Infosys",
+          "McKinsey",
+          "Google",
+          "Amazon",
+          "Apple",
+          "Flipkart",
+          "Samsung"
+        ],
+        "students_placed": 272
+      },
+      {
+        "id": 11,
+        "college_id": 4,
+        "year": 2023,
+        "avg_package": 26.1,
+        "highest_package": 65.9,
+        "median_package": 19.6,
+        "placement_pct": 90.8,
+        "top_recruiters": [
+          "Amazon",
+          "JP Morgan",
+          "Infosys",
+          "Flipkart",
+          "McKinsey",
+          "Deloitte",
+          "Walmart",
+          "TCS",
+          "Meta",
+          "Intel",
+          "Oracle",
+          "Wipro"
+        ],
+        "students_placed": 272
+      },
+      {
+        "id": 10,
+        "college_id": 4,
+        "year": 2022,
+        "avg_package": 22.2,
+        "highest_package": 106.4,
+        "median_package": 16.7,
+        "placement_pct": 94.9,
+        "top_recruiters": [
+          "JP Morgan",
+          "Deloitte",
+          "Google",
+          "Cisco",
+          "Samsung",
+          "TCS",
+          "Flipkart",
+          "Apple",
+          "BCG",
+          "Wipro"
+        ],
+        "students_placed": 284
+      }
+    ],
+    "reviews": [
+      {
+        "id": 9,
+        "college_id": 4,
+        "user_name": "Rahul S.",
+        "rating": 4,
+        "title": "Great college experience",
+        "pros": "Excellent faculty, great campus",
+        "cons": "Hostel food could improve",
+        "comment": "Had an amazing 4 years here. The faculty is supportive and placements are excellent.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 10,
+        "college_id": 4,
+        "user_name": "Priya M.",
+        "rating": 5,
+        "title": "Good academics, average infra",
+        "pros": "Strong academics, good peers",
+        "cons": "Infrastructure needs upgrade",
+        "comment": "Academics are top-notch but infrastructure needs some work.",
+        "created_at": "2026-04-29 14:06:14"
+      }
+    ],
+    "cutoffs": [
+      {
+        "id": 16,
+        "college_id": 4,
+        "exam": "JEE Advanced",
+        "category": "General",
+        "min_rank": 1,
+        "max_rank": 320,
+        "course": "CSE",
+        "year": 2024
+      },
+      {
+        "id": 17,
+        "college_id": 4,
+        "exam": "JEE Advanced",
+        "category": "General",
+        "min_rank": 320,
+        "max_rank": 820,
+        "course": "ECE",
+        "year": 2024
+      },
+      {
+        "id": 18,
+        "college_id": 4,
+        "exam": "JEE Advanced",
+        "category": "General",
+        "min_rank": 820,
+        "max_rank": 1820,
+        "course": "ME",
+        "year": 2024
+      },
+      {
+        "id": 19,
+        "college_id": 4,
+        "exam": "JEE Advanced",
+        "category": "OBC",
+        "min_rank": 1,
+        "max_rank": 620,
+        "course": "CSE",
+        "year": 2024
+      },
+      {
+        "id": 20,
+        "college_id": 4,
+        "exam": "JEE Advanced",
+        "category": "SC",
+        "min_rank": 1,
+        "max_rank": 1120,
+        "course": "CSE",
+        "year": 2024
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Indian Institute of Technology Kharagpur",
+    "short_name": "IIT Kharagpur",
+    "city": "Kharagpur",
+    "state": "West Bengal",
+    "type": "Government",
+    "established": 1951,
+    "rating": 4.7,
+    "ranking": 5,
+    "description": "Oldest IIT with the largest campus and diverse departments.",
+    "website": "https://www.iitkgp.ac.in",
+    "image_url": null,
+    "approved_by": "UGC, AICTE",
+    "campus_size": "2100 acres",
+    "logo_emoji": "🏛️",
+    "created_at": "2026-04-29 14:06:14",
+    "min_fees": 400000,
+    "max_fees": 1000000,
+    "latest_avg_package": 26.2,
+    "latest_placement_pct": 98.2,
+    "review_count": 4,
+    "courses": [
+      {
+        "id": 33,
+        "college_id": 5,
+        "name": "Chemical Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 60,
+        "degree": "B.Tech",
+        "specialization": "CH"
+      },
+      {
+        "id": 32,
+        "college_id": 5,
+        "name": "Civil Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 80,
+        "degree": "B.Tech",
+        "specialization": "CE"
+      },
+      {
+        "id": 29,
+        "college_id": 5,
+        "name": "Computer Science & Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 120,
+        "degree": "B.Tech",
+        "specialization": "CSE"
+      },
+      {
+        "id": 30,
+        "college_id": 5,
+        "name": "Electrical Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 100,
+        "degree": "B.Tech",
+        "specialization": "EE"
+      },
+      {
+        "id": 31,
+        "college_id": 5,
+        "name": "Mechanical Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 100,
+        "degree": "B.Tech",
+        "specialization": "ME"
+      },
+      {
+        "id": 34,
+        "college_id": 5,
+        "name": "M.Tech Computer Science",
+        "duration": "2 years",
+        "fees": 400000,
+        "seats": 50,
+        "degree": "M.Tech",
+        "specialization": "CSE"
+      },
+      {
+        "id": 35,
+        "college_id": 5,
+        "name": "MBA",
+        "duration": "2 years",
+        "fees": 1000000,
+        "seats": 60,
+        "degree": "MBA",
+        "specialization": "Management"
+      }
+    ],
+    "placements": [
+      {
+        "id": 15,
+        "college_id": 5,
+        "year": 2024,
+        "avg_package": 26.2,
+        "highest_package": 118.1,
+        "median_package": 19.7,
+        "placement_pct": 98.2,
+        "top_recruiters": [
+          "Wipro",
+          "Microsoft",
+          "Infosys",
+          "BCG",
+          "Adobe"
+        ],
+        "students_placed": 294
+      },
+      {
+        "id": 14,
+        "college_id": 5,
+        "year": 2023,
+        "avg_package": 19.7,
+        "highest_package": 97.8,
+        "median_package": 14.8,
+        "placement_pct": 87.7,
+        "top_recruiters": [
+          "Deloitte",
+          "Infosys",
+          "Oracle",
+          "McKinsey",
+          "BCG",
+          "Meta",
+          "Flipkart",
+          "Samsung"
+        ],
+        "students_placed": 262
+      },
+      {
+        "id": 13,
+        "college_id": 5,
+        "year": 2022,
+        "avg_package": 25.4,
+        "highest_package": 101.8,
+        "median_package": 19,
+        "placement_pct": 95.7,
+        "top_recruiters": [
+          "Google",
+          "Adobe",
+          "Wipro",
+          "Cisco",
+          "Microsoft",
+          "Infosys",
+          "Intel",
+          "McKinsey",
+          "Oracle",
+          "JP Morgan"
+        ],
+        "students_placed": 287
+      }
+    ],
+    "reviews": [
+      {
+        "id": 11,
+        "college_id": 5,
+        "user_name": "Rahul S.",
+        "rating": 5,
+        "title": "Great college experience",
+        "pros": "Excellent faculty, great campus",
+        "cons": "Hostel food could improve",
+        "comment": "Had an amazing 4 years here. The faculty is supportive and placements are excellent.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 12,
+        "college_id": 5,
+        "user_name": "Priya M.",
+        "rating": 5,
+        "title": "Good academics, average infra",
+        "pros": "Strong academics, good peers",
+        "cons": "Infrastructure needs upgrade",
+        "comment": "Academics are top-notch but infrastructure needs some work.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 13,
+        "college_id": 5,
+        "user_name": "Arjun K.",
+        "rating": 5,
+        "title": "Wonderful campus life",
+        "pros": "Beautiful campus, active clubs",
+        "cons": "City is a bit remote",
+        "comment": "The campus life is vibrant with many cultural and tech fests.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 14,
+        "college_id": 5,
+        "user_name": "Sneha R.",
+        "rating": 5,
+        "title": "Placement powerhouse",
+        "pros": "Amazing placements, strong alumni",
+        "cons": "High pressure environment",
+        "comment": "If you want great placements, this is the place to be.",
+        "created_at": "2026-04-29 14:06:14"
+      }
+    ],
+    "cutoffs": [
+      {
+        "id": 21,
+        "college_id": 5,
+        "exam": "JEE Advanced",
+        "category": "General",
+        "min_rank": 1,
+        "max_rank": 400,
+        "course": "CSE",
+        "year": 2024
+      },
+      {
+        "id": 22,
+        "college_id": 5,
+        "exam": "JEE Advanced",
+        "category": "General",
+        "min_rank": 400,
+        "max_rank": 900,
+        "course": "ECE",
+        "year": 2024
+      },
+      {
+        "id": 23,
+        "college_id": 5,
+        "exam": "JEE Advanced",
+        "category": "General",
+        "min_rank": 900,
+        "max_rank": 1900,
+        "course": "ME",
+        "year": 2024
+      },
+      {
+        "id": 24,
+        "college_id": 5,
+        "exam": "JEE Advanced",
+        "category": "OBC",
+        "min_rank": 1,
+        "max_rank": 700,
+        "course": "CSE",
+        "year": 2024
+      },
+      {
+        "id": 25,
+        "college_id": 5,
+        "exam": "JEE Advanced",
+        "category": "SC",
+        "min_rank": 1,
+        "max_rank": 1200,
+        "course": "CSE",
+        "year": 2024
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Indian Institute of Technology Roorkee",
+    "short_name": "IIT Roorkee",
+    "city": "Roorkee",
+    "state": "Uttarakhand",
+    "type": "Government",
+    "established": 1847,
+    "rating": 4.6,
+    "ranking": 6,
+    "description": "One of Indias oldest technical institutions with rich heritage.",
+    "website": "https://www.iitr.ac.in",
+    "image_url": null,
+    "approved_by": "UGC, AICTE",
+    "campus_size": "365 acres",
+    "logo_emoji": "🎓",
+    "created_at": "2026-04-29 14:06:14",
+    "min_fees": 400000,
+    "max_fees": 1000000,
+    "latest_avg_package": 24.7,
+    "latest_placement_pct": 85.9,
+    "review_count": 4,
+    "courses": [
+      {
+        "id": 40,
+        "college_id": 6,
+        "name": "Chemical Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 60,
+        "degree": "B.Tech",
+        "specialization": "CH"
+      },
+      {
+        "id": 39,
+        "college_id": 6,
+        "name": "Civil Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 80,
+        "degree": "B.Tech",
+        "specialization": "CE"
+      },
+      {
+        "id": 36,
+        "college_id": 6,
+        "name": "Computer Science & Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 120,
+        "degree": "B.Tech",
+        "specialization": "CSE"
+      },
+      {
+        "id": 37,
+        "college_id": 6,
+        "name": "Electrical Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 100,
+        "degree": "B.Tech",
+        "specialization": "EE"
+      },
+      {
+        "id": 38,
+        "college_id": 6,
+        "name": "Mechanical Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 100,
+        "degree": "B.Tech",
+        "specialization": "ME"
+      },
+      {
+        "id": 41,
+        "college_id": 6,
+        "name": "M.Tech Computer Science",
+        "duration": "2 years",
+        "fees": 400000,
+        "seats": 50,
+        "degree": "M.Tech",
+        "specialization": "CSE"
+      },
+      {
+        "id": 42,
+        "college_id": 6,
+        "name": "MBA",
+        "duration": "2 years",
+        "fees": 1000000,
+        "seats": 60,
+        "degree": "MBA",
+        "specialization": "Management"
+      }
+    ],
+    "placements": [
+      {
+        "id": 18,
+        "college_id": 6,
+        "year": 2024,
+        "avg_package": 24.7,
+        "highest_package": 89,
+        "median_package": 18.5,
+        "placement_pct": 85.9,
+        "top_recruiters": [
+          "Wipro",
+          "Cisco",
+          "Meta",
+          "JP Morgan",
+          "Google",
+          "Walmart",
+          "Microsoft",
+          "Samsung"
+        ],
+        "students_placed": 257
+      },
+      {
+        "id": 17,
+        "college_id": 6,
+        "year": 2023,
+        "avg_package": 23.9,
+        "highest_package": 124.8,
+        "median_package": 17.9,
+        "placement_pct": 99.9,
+        "top_recruiters": [
+          "Intel",
+          "Google",
+          "BCG",
+          "Goldman Sachs",
+          "Deloitte",
+          "Cisco",
+          "Microsoft",
+          "JP Morgan",
+          "Apple",
+          "Amazon",
+          "Meta",
+          "TCS"
+        ],
+        "students_placed": 299
+      },
+      {
+        "id": 16,
+        "college_id": 6,
+        "year": 2022,
+        "avg_package": 27,
+        "highest_package": 102.8,
+        "median_package": 20.3,
+        "placement_pct": 96.6,
+        "top_recruiters": [
+          "Infosys",
+          "Goldman Sachs",
+          "Apple",
+          "Meta",
+          "Deloitte",
+          "TCS",
+          "Amazon",
+          "Adobe",
+          "Samsung",
+          "Wipro",
+          "Walmart"
+        ],
+        "students_placed": 289
+      }
+    ],
+    "reviews": [
+      {
+        "id": 15,
+        "college_id": 6,
+        "user_name": "Rahul S.",
+        "rating": 4,
+        "title": "Great college experience",
+        "pros": "Excellent faculty, great campus",
+        "cons": "Hostel food could improve",
+        "comment": "Had an amazing 4 years here. The faculty is supportive and placements are excellent.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 16,
+        "college_id": 6,
+        "user_name": "Priya M.",
+        "rating": 5,
+        "title": "Good academics, average infra",
+        "pros": "Strong academics, good peers",
+        "cons": "Infrastructure needs upgrade",
+        "comment": "Academics are top-notch but infrastructure needs some work.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 17,
+        "college_id": 6,
+        "user_name": "Arjun K.",
+        "rating": 4,
+        "title": "Wonderful campus life",
+        "pros": "Beautiful campus, active clubs",
+        "cons": "City is a bit remote",
+        "comment": "The campus life is vibrant with many cultural and tech fests.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 18,
+        "college_id": 6,
+        "user_name": "Sneha R.",
+        "rating": 5,
+        "title": "Placement powerhouse",
+        "pros": "Amazing placements, strong alumni",
+        "cons": "High pressure environment",
+        "comment": "If you want great placements, this is the place to be.",
+        "created_at": "2026-04-29 14:06:14"
+      }
+    ],
+    "cutoffs": [
+      {
+        "id": 26,
+        "college_id": 6,
+        "exam": "JEE Advanced",
+        "category": "General",
+        "min_rank": 1,
+        "max_rank": 480,
+        "course": "CSE",
+        "year": 2024
+      },
+      {
+        "id": 27,
+        "college_id": 6,
+        "exam": "JEE Advanced",
+        "category": "General",
+        "min_rank": 480,
+        "max_rank": 980,
+        "course": "ECE",
+        "year": 2024
+      },
+      {
+        "id": 28,
+        "college_id": 6,
+        "exam": "JEE Advanced",
+        "category": "General",
+        "min_rank": 980,
+        "max_rank": 1980,
+        "course": "ME",
+        "year": 2024
+      },
+      {
+        "id": 29,
+        "college_id": 6,
+        "exam": "JEE Advanced",
+        "category": "OBC",
+        "min_rank": 1,
+        "max_rank": 780,
+        "course": "CSE",
+        "year": 2024
+      },
+      {
+        "id": 30,
+        "college_id": 6,
+        "exam": "JEE Advanced",
+        "category": "SC",
+        "min_rank": 1,
+        "max_rank": 1280,
+        "course": "CSE",
+        "year": 2024
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Indian Institute of Technology Guwahati",
+    "short_name": "IIT Guwahati",
+    "city": "Guwahati",
+    "state": "Assam",
+    "type": "Government",
+    "established": 1994,
+    "rating": 4.5,
+    "ranking": 7,
+    "description": "Premier institute in Northeast India on the banks of Brahmaputra.",
+    "website": "https://www.iitg.ac.in",
+    "image_url": null,
+    "approved_by": "UGC, AICTE",
+    "campus_size": "700 acres",
+    "logo_emoji": "🏛️",
+    "created_at": "2026-04-29 14:06:14",
+    "min_fees": 400000,
+    "max_fees": 1000000,
+    "latest_avg_package": 27.6,
+    "latest_placement_pct": 98.6,
+    "review_count": 2,
+    "courses": [
+      {
+        "id": 47,
+        "college_id": 7,
+        "name": "Chemical Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 60,
+        "degree": "B.Tech",
+        "specialization": "CH"
+      },
+      {
+        "id": 46,
+        "college_id": 7,
+        "name": "Civil Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 80,
+        "degree": "B.Tech",
+        "specialization": "CE"
+      },
+      {
+        "id": 43,
+        "college_id": 7,
+        "name": "Computer Science & Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 120,
+        "degree": "B.Tech",
+        "specialization": "CSE"
+      },
+      {
+        "id": 44,
+        "college_id": 7,
+        "name": "Electrical Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 100,
+        "degree": "B.Tech",
+        "specialization": "EE"
+      },
+      {
+        "id": 45,
+        "college_id": 7,
+        "name": "Mechanical Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 100,
+        "degree": "B.Tech",
+        "specialization": "ME"
+      },
+      {
+        "id": 48,
+        "college_id": 7,
+        "name": "M.Tech Computer Science",
+        "duration": "2 years",
+        "fees": 400000,
+        "seats": 50,
+        "degree": "M.Tech",
+        "specialization": "CSE"
+      },
+      {
+        "id": 49,
+        "college_id": 7,
+        "name": "MBA",
+        "duration": "2 years",
+        "fees": 1000000,
+        "seats": 60,
+        "degree": "MBA",
+        "specialization": "Management"
+      }
+    ],
+    "placements": [
+      {
+        "id": 21,
+        "college_id": 7,
+        "year": 2024,
+        "avg_package": 27.6,
+        "highest_package": 94.2,
+        "median_package": 20.7,
+        "placement_pct": 98.6,
+        "top_recruiters": [
+          "Google",
+          "Apple",
+          "BCG",
+          "Goldman Sachs",
+          "JP Morgan",
+          "TCS",
+          "Intel",
+          "Meta",
+          "Flipkart",
+          "Wipro",
+          "Samsung"
+        ],
+        "students_placed": 295
+      },
+      {
+        "id": 20,
+        "college_id": 7,
+        "year": 2023,
+        "avg_package": 23.9,
+        "highest_package": 111,
+        "median_package": 17.9,
+        "placement_pct": 95.7,
+        "top_recruiters": [
+          "Adobe",
+          "Walmart",
+          "Google",
+          "Wipro",
+          "Deloitte"
+        ],
+        "students_placed": 287
+      },
+      {
+        "id": 19,
+        "college_id": 7,
+        "year": 2022,
+        "avg_package": 23.2,
+        "highest_package": 93.4,
+        "median_package": 17.4,
+        "placement_pct": 98,
+        "top_recruiters": [
+          "Cisco",
+          "Microsoft",
+          "Oracle",
+          "Goldman Sachs",
+          "Amazon"
+        ],
+        "students_placed": 294
+      }
+    ],
+    "reviews": [
+      {
+        "id": 19,
+        "college_id": 7,
+        "user_name": "Rahul S.",
+        "rating": 4,
+        "title": "Great college experience",
+        "pros": "Excellent faculty, great campus",
+        "cons": "Hostel food could improve",
+        "comment": "Had an amazing 4 years here. The faculty is supportive and placements are excellent.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 20,
+        "college_id": 7,
+        "user_name": "Priya M.",
+        "rating": 4,
+        "title": "Good academics, average infra",
+        "pros": "Strong academics, good peers",
+        "cons": "Infrastructure needs upgrade",
+        "comment": "Academics are top-notch but infrastructure needs some work.",
+        "created_at": "2026-04-29 14:06:14"
+      }
+    ],
+    "cutoffs": [
+      {
+        "id": 31,
+        "college_id": 7,
+        "exam": "JEE Advanced",
+        "category": "General",
+        "min_rank": 1,
+        "max_rank": 560,
+        "course": "CSE",
+        "year": 2024
+      },
+      {
+        "id": 32,
+        "college_id": 7,
+        "exam": "JEE Advanced",
+        "category": "General",
+        "min_rank": 560,
+        "max_rank": 1060,
+        "course": "ECE",
+        "year": 2024
+      },
+      {
+        "id": 33,
+        "college_id": 7,
+        "exam": "JEE Advanced",
+        "category": "General",
+        "min_rank": 1060,
+        "max_rank": 2060,
+        "course": "ME",
+        "year": 2024
+      },
+      {
+        "id": 34,
+        "college_id": 7,
+        "exam": "JEE Advanced",
+        "category": "OBC",
+        "min_rank": 1,
+        "max_rank": 860,
+        "course": "CSE",
+        "year": 2024
+      },
+      {
+        "id": 35,
+        "college_id": 7,
+        "exam": "JEE Advanced",
+        "category": "SC",
+        "min_rank": 1,
+        "max_rank": 1360,
+        "course": "CSE",
+        "year": 2024
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Indian Institute of Technology Hyderabad",
+    "short_name": "IIT Hyderabad",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "type": "Government",
+    "established": 2008,
+    "rating": 4.5,
+    "ranking": 8,
+    "description": "Young IIT with strong focus on interdisciplinary research.",
+    "website": "https://www.iith.ac.in",
+    "image_url": null,
+    "approved_by": "UGC, AICTE",
+    "campus_size": "576 acres",
+    "logo_emoji": "🎓",
+    "created_at": "2026-04-29 14:06:14",
+    "min_fees": 400000,
+    "max_fees": 1000000,
+    "latest_avg_package": 27.1,
+    "latest_placement_pct": 92.6,
+    "review_count": 4,
+    "courses": [
+      {
+        "id": 54,
+        "college_id": 8,
+        "name": "Chemical Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 60,
+        "degree": "B.Tech",
+        "specialization": "CH"
+      },
+      {
+        "id": 53,
+        "college_id": 8,
+        "name": "Civil Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 80,
+        "degree": "B.Tech",
+        "specialization": "CE"
+      },
+      {
+        "id": 50,
+        "college_id": 8,
+        "name": "Computer Science & Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 120,
+        "degree": "B.Tech",
+        "specialization": "CSE"
+      },
+      {
+        "id": 51,
+        "college_id": 8,
+        "name": "Electrical Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 100,
+        "degree": "B.Tech",
+        "specialization": "EE"
+      },
+      {
+        "id": 52,
+        "college_id": 8,
+        "name": "Mechanical Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 100,
+        "degree": "B.Tech",
+        "specialization": "ME"
+      },
+      {
+        "id": 55,
+        "college_id": 8,
+        "name": "M.Tech Computer Science",
+        "duration": "2 years",
+        "fees": 400000,
+        "seats": 50,
+        "degree": "M.Tech",
+        "specialization": "CSE"
+      },
+      {
+        "id": 56,
+        "college_id": 8,
+        "name": "MBA",
+        "duration": "2 years",
+        "fees": 1000000,
+        "seats": 60,
+        "degree": "MBA",
+        "specialization": "Management"
+      }
+    ],
+    "placements": [
+      {
+        "id": 24,
+        "college_id": 8,
+        "year": 2024,
+        "avg_package": 27.1,
+        "highest_package": 113.4,
+        "median_package": 20.3,
+        "placement_pct": 92.6,
+        "top_recruiters": [
+          "Amazon",
+          "Wipro",
+          "Google",
+          "Samsung",
+          "McKinsey",
+          "Walmart",
+          "Infosys",
+          "Adobe",
+          "Flipkart",
+          "Cisco"
+        ],
+        "students_placed": 277
+      },
+      {
+        "id": 23,
+        "college_id": 8,
+        "year": 2023,
+        "avg_package": 24.4,
+        "highest_package": 79.4,
+        "median_package": 18.3,
+        "placement_pct": 89.6,
+        "top_recruiters": [
+          "Cisco",
+          "Amazon",
+          "Deloitte",
+          "Meta",
+          "Walmart"
+        ],
+        "students_placed": 268
+      },
+      {
+        "id": 22,
+        "college_id": 8,
+        "year": 2022,
+        "avg_package": 20.6,
+        "highest_package": 103.4,
+        "median_package": 15.5,
+        "placement_pct": 99.4,
+        "top_recruiters": [
+          "Wipro",
+          "Amazon",
+          "Oracle",
+          "Google",
+          "McKinsey",
+          "Flipkart",
+          "Deloitte"
+        ],
+        "students_placed": 298
+      }
+    ],
+    "reviews": [
+      {
+        "id": 21,
+        "college_id": 8,
+        "user_name": "Rahul S.",
+        "rating": 4,
+        "title": "Great college experience",
+        "pros": "Excellent faculty, great campus",
+        "cons": "Hostel food could improve",
+        "comment": "Had an amazing 4 years here. The faculty is supportive and placements are excellent.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 22,
+        "college_id": 8,
+        "user_name": "Priya M.",
+        "rating": 4,
+        "title": "Good academics, average infra",
+        "pros": "Strong academics, good peers",
+        "cons": "Infrastructure needs upgrade",
+        "comment": "Academics are top-notch but infrastructure needs some work.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 23,
+        "college_id": 8,
+        "user_name": "Arjun K.",
+        "rating": 4,
+        "title": "Wonderful campus life",
+        "pros": "Beautiful campus, active clubs",
+        "cons": "City is a bit remote",
+        "comment": "The campus life is vibrant with many cultural and tech fests.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 24,
+        "college_id": 8,
+        "user_name": "Sneha R.",
+        "rating": 5,
+        "title": "Placement powerhouse",
+        "pros": "Amazing placements, strong alumni",
+        "cons": "High pressure environment",
+        "comment": "If you want great placements, this is the place to be.",
+        "created_at": "2026-04-29 14:06:14"
+      }
+    ],
+    "cutoffs": [
+      {
+        "id": 36,
+        "college_id": 8,
+        "exam": "JEE Advanced",
+        "category": "General",
+        "min_rank": 1,
+        "max_rank": 640,
+        "course": "CSE",
+        "year": 2024
+      },
+      {
+        "id": 37,
+        "college_id": 8,
+        "exam": "JEE Advanced",
+        "category": "General",
+        "min_rank": 640,
+        "max_rank": 1140,
+        "course": "ECE",
+        "year": 2024
+      },
+      {
+        "id": 38,
+        "college_id": 8,
+        "exam": "JEE Advanced",
+        "category": "General",
+        "min_rank": 1140,
+        "max_rank": 2140,
+        "course": "ME",
+        "year": 2024
+      },
+      {
+        "id": 39,
+        "college_id": 8,
+        "exam": "JEE Advanced",
+        "category": "OBC",
+        "min_rank": 1,
+        "max_rank": 940,
+        "course": "CSE",
+        "year": 2024
+      },
+      {
+        "id": 40,
+        "college_id": 8,
+        "exam": "JEE Advanced",
+        "category": "SC",
+        "min_rank": 1,
+        "max_rank": 1440,
+        "course": "CSE",
+        "year": 2024
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "NIT Trichy",
+    "short_name": "NIT Trichy",
+    "city": "Tiruchirappalli",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "established": 1964,
+    "rating": 4.4,
+    "ranking": 9,
+    "description": "Top-ranked NIT known for strong placements and academics.",
+    "website": "https://www.nitt.edu",
+    "image_url": null,
+    "approved_by": "UGC, AICTE",
+    "campus_size": "800 acres",
+    "logo_emoji": "🏫",
+    "created_at": "2026-04-29 14:06:14",
+    "min_fees": 300000,
+    "max_fees": 550000,
+    "latest_avg_package": 12.5,
+    "latest_placement_pct": 82.6,
+    "review_count": 3,
+    "courses": [
+      {
+        "id": 57,
+        "college_id": 9,
+        "name": "Computer Science & Engineering",
+        "duration": "4 years",
+        "fees": 550000,
+        "seats": 150,
+        "degree": "B.Tech",
+        "specialization": "CSE"
+      },
+      {
+        "id": 60,
+        "college_id": 9,
+        "name": "Electrical Engineering",
+        "duration": "4 years",
+        "fees": 550000,
+        "seats": 90,
+        "degree": "B.Tech",
+        "specialization": "EE"
+      },
+      {
+        "id": 58,
+        "college_id": 9,
+        "name": "Electronics & Communication",
+        "duration": "4 years",
+        "fees": 550000,
+        "seats": 120,
+        "degree": "B.Tech",
+        "specialization": "ECE"
+      },
+      {
+        "id": 59,
+        "college_id": 9,
+        "name": "Mechanical Engineering",
+        "duration": "4 years",
+        "fees": 550000,
+        "seats": 120,
+        "degree": "B.Tech",
+        "specialization": "ME"
+      },
+      {
+        "id": 61,
+        "college_id": 9,
+        "name": "M.Tech Computer Science",
+        "duration": "2 years",
+        "fees": 300000,
+        "seats": 40,
+        "degree": "M.Tech",
+        "specialization": "CSE"
+      }
+    ],
+    "placements": [
+      {
+        "id": 27,
+        "college_id": 9,
+        "year": 2024,
+        "avg_package": 12.5,
+        "highest_package": 57.5,
+        "median_package": 9.4,
+        "placement_pct": 82.6,
+        "top_recruiters": [
+          "Cisco",
+          "Meta",
+          "Samsung",
+          "Goldman Sachs",
+          "Oracle",
+          "Adobe",
+          "Wipro",
+          "Google",
+          "Deloitte",
+          "TCS",
+          "Walmart",
+          "Infosys"
+        ],
+        "students_placed": 247
+      },
+      {
+        "id": 26,
+        "college_id": 9,
+        "year": 2023,
+        "avg_package": 17,
+        "highest_package": 54.9,
+        "median_package": 12.8,
+        "placement_pct": 77.2,
+        "top_recruiters": [
+          "Oracle",
+          "Goldman Sachs",
+          "Apple",
+          "JP Morgan",
+          "Adobe",
+          "Walmart",
+          "Intel",
+          "McKinsey",
+          "Meta"
+        ],
+        "students_placed": 231
+      },
+      {
+        "id": 25,
+        "college_id": 9,
+        "year": 2022,
+        "avg_package": 16.6,
+        "highest_package": 78.2,
+        "median_package": 12.5,
+        "placement_pct": 78.5,
+        "top_recruiters": [
+          "Flipkart",
+          "Apple",
+          "McKinsey",
+          "Intel",
+          "BCG",
+          "Samsung",
+          "Amazon",
+          "Microsoft",
+          "Cisco",
+          "Google",
+          "Meta",
+          "Infosys"
+        ],
+        "students_placed": 235
+      }
+    ],
+    "reviews": [
+      {
+        "id": 25,
+        "college_id": 9,
+        "user_name": "Rahul S.",
+        "rating": 4,
+        "title": "Great college experience",
+        "pros": "Excellent faculty, great campus",
+        "cons": "Hostel food could improve",
+        "comment": "Had an amazing 4 years here. The faculty is supportive and placements are excellent.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 26,
+        "college_id": 9,
+        "user_name": "Priya M.",
+        "rating": 4,
+        "title": "Good academics, average infra",
+        "pros": "Strong academics, good peers",
+        "cons": "Infrastructure needs upgrade",
+        "comment": "Academics are top-notch but infrastructure needs some work.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 27,
+        "college_id": 9,
+        "user_name": "Arjun K.",
+        "rating": 4,
+        "title": "Wonderful campus life",
+        "pros": "Beautiful campus, active clubs",
+        "cons": "City is a bit remote",
+        "comment": "The campus life is vibrant with many cultural and tech fests.",
+        "created_at": "2026-04-29 14:06:14"
+      }
+    ],
+    "cutoffs": [
+      {
+        "id": 41,
+        "college_id": 9,
+        "exam": "JEE Main",
+        "category": "General",
+        "min_rank": 1,
+        "max_rank": 3600,
+        "course": "CSE",
+        "year": 2024
+      },
+      {
+        "id": 42,
+        "college_id": 9,
+        "exam": "JEE Main",
+        "category": "General",
+        "min_rank": 3600,
+        "max_rank": 6600,
+        "course": "ECE",
+        "year": 2024
+      },
+      {
+        "id": 43,
+        "college_id": 9,
+        "exam": "JEE Main",
+        "category": "General",
+        "min_rank": 6600,
+        "max_rank": 11600,
+        "course": "ME",
+        "year": 2024
+      },
+      {
+        "id": 44,
+        "college_id": 9,
+        "exam": "JEE Main",
+        "category": "OBC",
+        "min_rank": 1,
+        "max_rank": 5600,
+        "course": "CSE",
+        "year": 2024
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "name": "IIT BHU Varanasi",
+    "short_name": "IIT BHU",
+    "city": "Varanasi",
+    "state": "Uttar Pradesh",
+    "type": "Government",
+    "established": 1919,
+    "rating": 4.5,
+    "ranking": 9,
+    "description": "Historic institute within Banaras Hindu University campus.",
+    "website": "https://iitbhu.ac.in",
+    "image_url": null,
+    "approved_by": "UGC, AICTE",
+    "campus_size": "1300 acres",
+    "logo_emoji": "🏛️",
+    "created_at": "2026-04-29 14:06:14",
+    "min_fees": 400000,
+    "max_fees": 1000000,
+    "latest_avg_package": 24.9,
+    "latest_placement_pct": 89.8,
+    "review_count": 3,
+    "courses": [
+      {
+        "id": 138,
+        "college_id": 24,
+        "name": "Chemical Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 60,
+        "degree": "B.Tech",
+        "specialization": "CH"
+      },
+      {
+        "id": 137,
+        "college_id": 24,
+        "name": "Civil Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 80,
+        "degree": "B.Tech",
+        "specialization": "CE"
+      },
+      {
+        "id": 134,
+        "college_id": 24,
+        "name": "Computer Science & Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 120,
+        "degree": "B.Tech",
+        "specialization": "CSE"
+      },
+      {
+        "id": 135,
+        "college_id": 24,
+        "name": "Electrical Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 100,
+        "degree": "B.Tech",
+        "specialization": "EE"
+      },
+      {
+        "id": 136,
+        "college_id": 24,
+        "name": "Mechanical Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 100,
+        "degree": "B.Tech",
+        "specialization": "ME"
+      },
+      {
+        "id": 139,
+        "college_id": 24,
+        "name": "M.Tech Computer Science",
+        "duration": "2 years",
+        "fees": 400000,
+        "seats": 50,
+        "degree": "M.Tech",
+        "specialization": "CSE"
+      },
+      {
+        "id": 140,
+        "college_id": 24,
+        "name": "MBA",
+        "duration": "2 years",
+        "fees": 1000000,
+        "seats": 60,
+        "degree": "MBA",
+        "specialization": "Management"
+      }
+    ],
+    "placements": [
+      {
+        "id": 72,
+        "college_id": 24,
+        "year": 2024,
+        "avg_package": 24.9,
+        "highest_package": 95.4,
+        "median_package": 18.7,
+        "placement_pct": 89.8,
+        "top_recruiters": [
+          "Samsung",
+          "Infosys",
+          "Flipkart",
+          "Deloitte",
+          "Intel",
+          "McKinsey",
+          "Apple",
+          "Meta",
+          "Wipro",
+          "BCG"
+        ],
+        "students_placed": 269
+      },
+      {
+        "id": 71,
+        "college_id": 24,
+        "year": 2023,
+        "avg_package": 21.6,
+        "highest_package": 114.8,
+        "median_package": 16.2,
+        "placement_pct": 88.2,
+        "top_recruiters": [
+          "Cisco",
+          "JP Morgan",
+          "McKinsey",
+          "Samsung",
+          "Deloitte"
+        ],
+        "students_placed": 264
+      },
+      {
+        "id": 70,
+        "college_id": 24,
+        "year": 2022,
+        "avg_package": 18.3,
+        "highest_package": 89.3,
+        "median_package": 13.7,
+        "placement_pct": 96.7,
+        "top_recruiters": [
+          "Walmart",
+          "Apple",
+          "Wipro",
+          "Infosys",
+          "Oracle",
+          "Amazon",
+          "Deloitte",
+          "BCG",
+          "Samsung",
+          "Microsoft",
+          "Adobe"
+        ],
+        "students_placed": 289
+      }
+    ],
+    "reviews": [
+      {
+        "id": 71,
+        "college_id": 24,
+        "user_name": "Rahul S.",
+        "rating": 4,
+        "title": "Great college experience",
+        "pros": "Excellent faculty, great campus",
+        "cons": "Hostel food could improve",
+        "comment": "Had an amazing 4 years here. The faculty is supportive and placements are excellent.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 72,
+        "college_id": 24,
+        "user_name": "Priya M.",
+        "rating": 5,
+        "title": "Good academics, average infra",
+        "pros": "Strong academics, good peers",
+        "cons": "Infrastructure needs upgrade",
+        "comment": "Academics are top-notch but infrastructure needs some work.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 73,
+        "college_id": 24,
+        "user_name": "Arjun K.",
+        "rating": 5,
+        "title": "Wonderful campus life",
+        "pros": "Beautiful campus, active clubs",
+        "cons": "City is a bit remote",
+        "comment": "The campus life is vibrant with many cultural and tech fests.",
+        "created_at": "2026-04-29 14:06:14"
+      }
+    ],
+    "cutoffs": [
+      {
+        "id": 82,
+        "college_id": 24,
+        "exam": "JEE Advanced",
+        "category": "General",
+        "min_rank": 1,
+        "max_rank": 720,
+        "course": "CSE",
+        "year": 2024
+      },
+      {
+        "id": 83,
+        "college_id": 24,
+        "exam": "JEE Advanced",
+        "category": "General",
+        "min_rank": 720,
+        "max_rank": 1220,
+        "course": "ECE",
+        "year": 2024
+      },
+      {
+        "id": 84,
+        "college_id": 24,
+        "exam": "JEE Advanced",
+        "category": "General",
+        "min_rank": 1220,
+        "max_rank": 2220,
+        "course": "ME",
+        "year": 2024
+      },
+      {
+        "id": 85,
+        "college_id": 24,
+        "exam": "JEE Advanced",
+        "category": "OBC",
+        "min_rank": 1,
+        "max_rank": 1020,
+        "course": "CSE",
+        "year": 2024
+      },
+      {
+        "id": 86,
+        "college_id": 24,
+        "exam": "JEE Advanced",
+        "category": "SC",
+        "min_rank": 1,
+        "max_rank": 1520,
+        "course": "CSE",
+        "year": 2024
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "NIT Surathkal",
+    "short_name": "NIT Surathkal",
+    "city": "Mangalore",
+    "state": "Karnataka",
+    "type": "Government",
+    "established": 1960,
+    "rating": 4.4,
+    "ranking": 10,
+    "description": "Coastal campus with strong industry connections.",
+    "website": "https://www.nitk.ac.in",
+    "image_url": null,
+    "approved_by": "UGC, AICTE",
+    "campus_size": "295 acres",
+    "logo_emoji": "🏫",
+    "created_at": "2026-04-29 14:06:14",
+    "min_fees": 300000,
+    "max_fees": 550000,
+    "latest_avg_package": 12,
+    "latest_placement_pct": 85.7,
+    "review_count": 2,
+    "courses": [
+      {
+        "id": 67,
+        "college_id": 11,
+        "name": "Computer Science & Engineering",
+        "duration": "4 years",
+        "fees": 550000,
+        "seats": 150,
+        "degree": "B.Tech",
+        "specialization": "CSE"
+      },
+      {
+        "id": 70,
+        "college_id": 11,
+        "name": "Electrical Engineering",
+        "duration": "4 years",
+        "fees": 550000,
+        "seats": 90,
+        "degree": "B.Tech",
+        "specialization": "EE"
+      },
+      {
+        "id": 68,
+        "college_id": 11,
+        "name": "Electronics & Communication",
+        "duration": "4 years",
+        "fees": 550000,
+        "seats": 120,
+        "degree": "B.Tech",
+        "specialization": "ECE"
+      },
+      {
+        "id": 69,
+        "college_id": 11,
+        "name": "Mechanical Engineering",
+        "duration": "4 years",
+        "fees": 550000,
+        "seats": 120,
+        "degree": "B.Tech",
+        "specialization": "ME"
+      },
+      {
+        "id": 71,
+        "college_id": 11,
+        "name": "M.Tech Computer Science",
+        "duration": "2 years",
+        "fees": 300000,
+        "seats": 40,
+        "degree": "M.Tech",
+        "specialization": "CSE"
+      }
+    ],
+    "placements": [
+      {
+        "id": 33,
+        "college_id": 11,
+        "year": 2024,
+        "avg_package": 12,
+        "highest_package": 45.8,
+        "median_package": 9,
+        "placement_pct": 85.7,
+        "top_recruiters": [
+          "TCS",
+          "Amazon",
+          "Intel",
+          "Flipkart",
+          "JP Morgan"
+        ],
+        "students_placed": 257
+      },
+      {
+        "id": 32,
+        "college_id": 11,
+        "year": 2023,
+        "avg_package": 16.2,
+        "highest_package": 81.3,
+        "median_package": 12.1,
+        "placement_pct": 79,
+        "top_recruiters": [
+          "Cisco",
+          "Google",
+          "Microsoft",
+          "Walmart",
+          "Intel",
+          "Infosys",
+          "TCS",
+          "Adobe"
+        ],
+        "students_placed": 237
+      },
+      {
+        "id": 31,
+        "college_id": 11,
+        "year": 2022,
+        "avg_package": 13.3,
+        "highest_package": 72,
+        "median_package": 10,
+        "placement_pct": 89.5,
+        "top_recruiters": [
+          "Goldman Sachs",
+          "Intel",
+          "Wipro",
+          "Meta",
+          "TCS",
+          "Adobe",
+          "Flipkart",
+          "Microsoft",
+          "BCG",
+          "Cisco",
+          "Samsung"
+        ],
+        "students_placed": 268
+      }
+    ],
+    "reviews": [
+      {
+        "id": 30,
+        "college_id": 11,
+        "user_name": "Rahul S.",
+        "rating": 4,
+        "title": "Great college experience",
+        "pros": "Excellent faculty, great campus",
+        "cons": "Hostel food could improve",
+        "comment": "Had an amazing 4 years here. The faculty is supportive and placements are excellent.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 31,
+        "college_id": 11,
+        "user_name": "Priya M.",
+        "rating": 4,
+        "title": "Good academics, average infra",
+        "pros": "Strong academics, good peers",
+        "cons": "Infrastructure needs upgrade",
+        "comment": "Academics are top-notch but infrastructure needs some work.",
+        "created_at": "2026-04-29 14:06:14"
+      }
+    ],
+    "cutoffs": [
+      {
+        "id": 49,
+        "college_id": 11,
+        "exam": "JEE Main",
+        "category": "General",
+        "min_rank": 1,
+        "max_rank": 4000,
+        "course": "CSE",
+        "year": 2024
+      },
+      {
+        "id": 50,
+        "college_id": 11,
+        "exam": "JEE Main",
+        "category": "General",
+        "min_rank": 4000,
+        "max_rank": 7000,
+        "course": "ECE",
+        "year": 2024
+      },
+      {
+        "id": 51,
+        "college_id": 11,
+        "exam": "JEE Main",
+        "category": "General",
+        "min_rank": 7000,
+        "max_rank": 12000,
+        "course": "ME",
+        "year": 2024
+      },
+      {
+        "id": 52,
+        "college_id": 11,
+        "exam": "JEE Main",
+        "category": "OBC",
+        "min_rank": 1,
+        "max_rank": 6000,
+        "course": "CSE",
+        "year": 2024
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "name": "BITS Pilani",
+    "short_name": "BITS Pilani",
+    "city": "Pilani",
+    "state": "Rajasthan",
+    "type": "Deemed",
+    "established": 1964,
+    "rating": 4.6,
+    "ranking": 11,
+    "description": "Premier private university with practice school system and strong alumni.",
+    "website": "https://www.bits-pilani.ac.in",
+    "image_url": null,
+    "approved_by": "UGC",
+    "campus_size": "328 acres",
+    "logo_emoji": "⭐",
+    "created_at": "2026-04-29 14:06:14",
+    "min_fees": 1200000,
+    "max_fees": 2000000,
+    "latest_avg_package": 25.7,
+    "latest_placement_pct": 92.8,
+    "review_count": 4,
+    "courses": [
+      {
+        "id": 80,
+        "college_id": 13,
+        "name": "Chemical Engineering",
+        "duration": "4 years",
+        "fees": 2000000,
+        "seats": 60,
+        "degree": "B.E.",
+        "specialization": "CH"
+      },
+      {
+        "id": 77,
+        "college_id": 13,
+        "name": "Computer Science",
+        "duration": "4 years",
+        "fees": 2000000,
+        "seats": 100,
+        "degree": "B.E.",
+        "specialization": "CSE"
+      },
+      {
+        "id": 78,
+        "college_id": 13,
+        "name": "Electronics & Instrumentation",
+        "duration": "4 years",
+        "fees": 2000000,
+        "seats": 80,
+        "degree": "B.E.",
+        "specialization": "EI"
+      },
+      {
+        "id": 79,
+        "college_id": 13,
+        "name": "Mechanical Engineering",
+        "duration": "4 years",
+        "fees": 2000000,
+        "seats": 80,
+        "degree": "B.E.",
+        "specialization": "ME"
+      },
+      {
+        "id": 81,
+        "college_id": 13,
+        "name": "M.E. Software Systems",
+        "duration": "2 years",
+        "fees": 1200000,
+        "seats": 40,
+        "degree": "M.E.",
+        "specialization": "SS"
+      }
+    ],
+    "placements": [
+      {
+        "id": 39,
+        "college_id": 13,
+        "year": 2024,
+        "avg_package": 25.7,
+        "highest_package": 112.3,
+        "median_package": 19.3,
+        "placement_pct": 92.8,
+        "top_recruiters": [
+          "Intel",
+          "Google",
+          "Oracle",
+          "McKinsey",
+          "Meta",
+          "JP Morgan",
+          "Samsung"
+        ],
+        "students_placed": 278
+      },
+      {
+        "id": 38,
+        "college_id": 13,
+        "year": 2023,
+        "avg_package": 19.1,
+        "highest_package": 105,
+        "median_package": 14.3,
+        "placement_pct": 88.5,
+        "top_recruiters": [
+          "Goldman Sachs",
+          "Flipkart",
+          "Walmart",
+          "TCS",
+          "McKinsey"
+        ],
+        "students_placed": 265
+      },
+      {
+        "id": 37,
+        "college_id": 13,
+        "year": 2022,
+        "avg_package": 21.3,
+        "highest_package": 81.8,
+        "median_package": 16,
+        "placement_pct": 96.7,
+        "top_recruiters": [
+          "Infosys",
+          "JP Morgan",
+          "Wipro",
+          "Apple",
+          "Samsung",
+          "Amazon",
+          "Walmart",
+          "Cisco",
+          "BCG",
+          "TCS",
+          "Adobe",
+          "Goldman Sachs"
+        ],
+        "students_placed": 290
+      }
+    ],
+    "reviews": [
+      {
+        "id": 34,
+        "college_id": 13,
+        "user_name": "Rahul S.",
+        "rating": 5,
+        "title": "Great college experience",
+        "pros": "Excellent faculty, great campus",
+        "cons": "Hostel food could improve",
+        "comment": "Had an amazing 4 years here. The faculty is supportive and placements are excellent.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 35,
+        "college_id": 13,
+        "user_name": "Priya M.",
+        "rating": 5,
+        "title": "Good academics, average infra",
+        "pros": "Strong academics, good peers",
+        "cons": "Infrastructure needs upgrade",
+        "comment": "Academics are top-notch but infrastructure needs some work.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 36,
+        "college_id": 13,
+        "user_name": "Arjun K.",
+        "rating": 4,
+        "title": "Wonderful campus life",
+        "pros": "Beautiful campus, active clubs",
+        "cons": "City is a bit remote",
+        "comment": "The campus life is vibrant with many cultural and tech fests.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 37,
+        "college_id": 13,
+        "user_name": "Sneha R.",
+        "rating": 5,
+        "title": "Placement powerhouse",
+        "pros": "Amazing placements, strong alumni",
+        "cons": "High pressure environment",
+        "comment": "If you want great placements, this is the place to be.",
+        "created_at": "2026-04-29 14:06:14"
+      }
+    ],
+    "cutoffs": [
+      {
+        "id": 57,
+        "college_id": 13,
+        "exam": "JEE Main",
+        "category": "General",
+        "min_rank": 1,
+        "max_rank": 8800,
+        "course": "CSE",
+        "year": 2024
+      },
+      {
+        "id": 58,
+        "college_id": 13,
+        "exam": "JEE Main",
+        "category": "General",
+        "min_rank": 8800,
+        "max_rank": 18800,
+        "course": "ECE",
+        "year": 2024
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "NIT Warangal",
+    "short_name": "NIT Warangal",
+    "city": "Warangal",
+    "state": "Telangana",
+    "type": "Government",
+    "established": 1959,
+    "rating": 4.3,
+    "ranking": 12,
+    "description": "Premier NIT with excellent placement record.",
+    "website": "https://www.nitw.ac.in",
+    "image_url": null,
+    "approved_by": "UGC, AICTE",
+    "campus_size": "248 acres",
+    "logo_emoji": "🏫",
+    "created_at": "2026-04-29 14:06:14",
+    "min_fees": 300000,
+    "max_fees": 550000,
+    "latest_avg_package": 14.2,
+    "latest_placement_pct": 85,
+    "review_count": 2,
+    "courses": [
+      {
+        "id": 62,
+        "college_id": 10,
+        "name": "Computer Science & Engineering",
+        "duration": "4 years",
+        "fees": 550000,
+        "seats": 150,
+        "degree": "B.Tech",
+        "specialization": "CSE"
+      },
+      {
+        "id": 65,
+        "college_id": 10,
+        "name": "Electrical Engineering",
+        "duration": "4 years",
+        "fees": 550000,
+        "seats": 90,
+        "degree": "B.Tech",
+        "specialization": "EE"
+      },
+      {
+        "id": 63,
+        "college_id": 10,
+        "name": "Electronics & Communication",
+        "duration": "4 years",
+        "fees": 550000,
+        "seats": 120,
+        "degree": "B.Tech",
+        "specialization": "ECE"
+      },
+      {
+        "id": 64,
+        "college_id": 10,
+        "name": "Mechanical Engineering",
+        "duration": "4 years",
+        "fees": 550000,
+        "seats": 120,
+        "degree": "B.Tech",
+        "specialization": "ME"
+      },
+      {
+        "id": 66,
+        "college_id": 10,
+        "name": "M.Tech Computer Science",
+        "duration": "2 years",
+        "fees": 300000,
+        "seats": 40,
+        "degree": "M.Tech",
+        "specialization": "CSE"
+      }
+    ],
+    "placements": [
+      {
+        "id": 30,
+        "college_id": 10,
+        "year": 2024,
+        "avg_package": 14.2,
+        "highest_package": 47.8,
+        "median_package": 10.6,
+        "placement_pct": 85,
+        "top_recruiters": [
+          "Cisco",
+          "Amazon",
+          "BCG",
+          "Apple",
+          "Goldman Sachs",
+          "Oracle",
+          "Meta",
+          "Adobe"
+        ],
+        "students_placed": 255
+      },
+      {
+        "id": 29,
+        "college_id": 10,
+        "year": 2023,
+        "avg_package": 14.7,
+        "highest_package": 58.6,
+        "median_package": 11,
+        "placement_pct": 87.2,
+        "top_recruiters": [
+          "Adobe",
+          "JP Morgan",
+          "Wipro",
+          "Samsung",
+          "Microsoft"
+        ],
+        "students_placed": 261
+      },
+      {
+        "id": 28,
+        "college_id": 10,
+        "year": 2022,
+        "avg_package": 11.4,
+        "highest_package": 45.1,
+        "median_package": 8.6,
+        "placement_pct": 87,
+        "top_recruiters": [
+          "BCG",
+          "Oracle",
+          "Flipkart",
+          "Google",
+          "Wipro",
+          "Apple",
+          "Intel",
+          "Goldman Sachs",
+          "Meta",
+          "Deloitte"
+        ],
+        "students_placed": 260
+      }
+    ],
+    "reviews": [
+      {
+        "id": 28,
+        "college_id": 10,
+        "user_name": "Rahul S.",
+        "rating": 4,
+        "title": "Great college experience",
+        "pros": "Excellent faculty, great campus",
+        "cons": "Hostel food could improve",
+        "comment": "Had an amazing 4 years here. The faculty is supportive and placements are excellent.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 29,
+        "college_id": 10,
+        "user_name": "Priya M.",
+        "rating": 5,
+        "title": "Good academics, average infra",
+        "pros": "Strong academics, good peers",
+        "cons": "Infrastructure needs upgrade",
+        "comment": "Academics are top-notch but infrastructure needs some work.",
+        "created_at": "2026-04-29 14:06:14"
+      }
+    ],
+    "cutoffs": [
+      {
+        "id": 45,
+        "college_id": 10,
+        "exam": "JEE Main",
+        "category": "General",
+        "min_rank": 1,
+        "max_rank": 4800,
+        "course": "CSE",
+        "year": 2024
+      },
+      {
+        "id": 46,
+        "college_id": 10,
+        "exam": "JEE Main",
+        "category": "General",
+        "min_rank": 4800,
+        "max_rank": 7800,
+        "course": "ECE",
+        "year": 2024
+      },
+      {
+        "id": 47,
+        "college_id": 10,
+        "exam": "JEE Main",
+        "category": "General",
+        "min_rank": 7800,
+        "max_rank": 12800,
+        "course": "ME",
+        "year": 2024
+      },
+      {
+        "id": 48,
+        "college_id": 10,
+        "exam": "JEE Main",
+        "category": "OBC",
+        "min_rank": 1,
+        "max_rank": 6800,
+        "course": "CSE",
+        "year": 2024
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "name": "VIT Vellore",
+    "short_name": "VIT Vellore",
+    "city": "Vellore",
+    "state": "Tamil Nadu",
+    "type": "Deemed",
+    "established": 1984,
+    "rating": 4.2,
+    "ranking": 13,
+    "description": "Top private university with excellent infrastructure and global tie-ups.",
+    "website": "https://vit.ac.in",
+    "image_url": null,
+    "approved_by": "UGC, NAAC A++",
+    "campus_size": "360 acres",
+    "logo_emoji": "⭐",
+    "created_at": "2026-04-29 14:06:14",
+    "min_fees": 1300000,
+    "max_fees": 2000000,
+    "latest_avg_package": 17.8,
+    "latest_placement_pct": 85.7,
+    "review_count": 3,
+    "courses": [
+      {
+        "id": 82,
+        "college_id": 14,
+        "name": "Computer Science & Engineering",
+        "duration": "4 years",
+        "fees": 1600000,
+        "seats": 200,
+        "degree": "B.Tech",
+        "specialization": "CSE"
+      },
+      {
+        "id": 83,
+        "college_id": 14,
+        "name": "Electronics & Communication",
+        "duration": "4 years",
+        "fees": 1400000,
+        "seats": 150,
+        "degree": "B.Tech",
+        "specialization": "ECE"
+      },
+      {
+        "id": 85,
+        "college_id": 14,
+        "name": "Information Technology",
+        "duration": "4 years",
+        "fees": 1500000,
+        "seats": 100,
+        "degree": "B.Tech",
+        "specialization": "IT"
+      },
+      {
+        "id": 84,
+        "college_id": 14,
+        "name": "Mechanical Engineering",
+        "duration": "4 years",
+        "fees": 1300000,
+        "seats": 120,
+        "degree": "B.Tech",
+        "specialization": "ME"
+      },
+      {
+        "id": 86,
+        "college_id": 14,
+        "name": "MBA",
+        "duration": "2 years",
+        "fees": 2000000,
+        "seats": 80,
+        "degree": "MBA",
+        "specialization": "Management"
+      }
+    ],
+    "placements": [
+      {
+        "id": 42,
+        "college_id": 14,
+        "year": 2024,
+        "avg_package": 17.8,
+        "highest_package": 52.4,
+        "median_package": 13.4,
+        "placement_pct": 85.7,
+        "top_recruiters": [
+          "JP Morgan",
+          "Amazon",
+          "Intel",
+          "Microsoft",
+          "Apple",
+          "Cisco",
+          "Meta",
+          "Walmart",
+          "Google",
+          "Infosys",
+          "Adobe"
+        ],
+        "students_placed": 257
+      },
+      {
+        "id": 41,
+        "college_id": 14,
+        "year": 2023,
+        "avg_package": 15.4,
+        "highest_package": 53.8,
+        "median_package": 11.6,
+        "placement_pct": 83.9,
+        "top_recruiters": [
+          "Google",
+          "Flipkart",
+          "McKinsey",
+          "Infosys",
+          "Cisco"
+        ],
+        "students_placed": 251
+      },
+      {
+        "id": 40,
+        "college_id": 14,
+        "year": 2022,
+        "avg_package": 14.4,
+        "highest_package": 73.2,
+        "median_package": 10.8,
+        "placement_pct": 79.8,
+        "top_recruiters": [
+          "Deloitte",
+          "Adobe",
+          "Meta",
+          "TCS",
+          "Apple",
+          "McKinsey",
+          "Flipkart",
+          "Cisco",
+          "BCG"
+        ],
+        "students_placed": 239
+      }
+    ],
+    "reviews": [
+      {
+        "id": 38,
+        "college_id": 14,
+        "user_name": "Rahul S.",
+        "rating": 4,
+        "title": "Great college experience",
+        "pros": "Excellent faculty, great campus",
+        "cons": "Hostel food could improve",
+        "comment": "Had an amazing 4 years here. The faculty is supportive and placements are excellent.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 39,
+        "college_id": 14,
+        "user_name": "Priya M.",
+        "rating": 4,
+        "title": "Good academics, average infra",
+        "pros": "Strong academics, good peers",
+        "cons": "Infrastructure needs upgrade",
+        "comment": "Academics are top-notch but infrastructure needs some work.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 40,
+        "college_id": 14,
+        "user_name": "Arjun K.",
+        "rating": 4,
+        "title": "Wonderful campus life",
+        "pros": "Beautiful campus, active clubs",
+        "cons": "City is a bit remote",
+        "comment": "The campus life is vibrant with many cultural and tech fests.",
+        "created_at": "2026-04-29 14:06:14"
+      }
+    ],
+    "cutoffs": [
+      {
+        "id": 59,
+        "college_id": 14,
+        "exam": "JEE Main",
+        "category": "General",
+        "min_rank": 1,
+        "max_rank": 10400,
+        "course": "CSE",
+        "year": 2024
+      },
+      {
+        "id": 60,
+        "college_id": 14,
+        "exam": "JEE Main",
+        "category": "General",
+        "min_rank": 10400,
+        "max_rank": 20400,
+        "course": "ECE",
+        "year": 2024
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Manipal Institute of Technology",
+    "short_name": "MIT Manipal",
+    "city": "Manipal",
+    "state": "Karnataka",
+    "type": "Deemed",
+    "established": 1957,
+    "rating": 4.3,
+    "ranking": 14,
+    "description": "Prestigious institution known for medical and engineering excellence.",
+    "website": "https://manipal.edu",
+    "image_url": null,
+    "approved_by": "UGC, NAAC A++",
+    "campus_size": "600 acres",
+    "logo_emoji": "⭐",
+    "created_at": "2026-04-29 14:06:14",
+    "min_fees": 1300000,
+    "max_fees": 2000000,
+    "latest_avg_package": 11.3,
+    "latest_placement_pct": 82,
+    "review_count": 4,
+    "courses": [
+      {
+        "id": 92,
+        "college_id": 16,
+        "name": "Computer Science & Engineering",
+        "duration": "4 years",
+        "fees": 1600000,
+        "seats": 200,
+        "degree": "B.Tech",
+        "specialization": "CSE"
+      },
+      {
+        "id": 93,
+        "college_id": 16,
+        "name": "Electronics & Communication",
+        "duration": "4 years",
+        "fees": 1400000,
+        "seats": 150,
+        "degree": "B.Tech",
+        "specialization": "ECE"
+      },
+      {
+        "id": 95,
+        "college_id": 16,
+        "name": "Information Technology",
+        "duration": "4 years",
+        "fees": 1500000,
+        "seats": 100,
+        "degree": "B.Tech",
+        "specialization": "IT"
+      },
+      {
+        "id": 94,
+        "college_id": 16,
+        "name": "Mechanical Engineering",
+        "duration": "4 years",
+        "fees": 1300000,
+        "seats": 120,
+        "degree": "B.Tech",
+        "specialization": "ME"
+      },
+      {
+        "id": 96,
+        "college_id": 16,
+        "name": "MBA",
+        "duration": "2 years",
+        "fees": 2000000,
+        "seats": 80,
+        "degree": "MBA",
+        "specialization": "Management"
+      }
+    ],
+    "placements": [
+      {
+        "id": 48,
+        "college_id": 16,
+        "year": 2024,
+        "avg_package": 11.3,
+        "highest_package": 41.7,
+        "median_package": 8.5,
+        "placement_pct": 82,
+        "top_recruiters": [
+          "Amazon",
+          "Intel",
+          "Deloitte",
+          "Meta",
+          "Adobe",
+          "Infosys",
+          "BCG",
+          "JP Morgan",
+          "Microsoft"
+        ],
+        "students_placed": 246
+      },
+      {
+        "id": 47,
+        "college_id": 16,
+        "year": 2023,
+        "avg_package": 10.1,
+        "highest_package": 49.6,
+        "median_package": 7.6,
+        "placement_pct": 83.8,
+        "top_recruiters": [
+          "Infosys",
+          "Oracle",
+          "Adobe",
+          "Wipro",
+          "Flipkart",
+          "Goldman Sachs",
+          "Deloitte",
+          "McKinsey"
+        ],
+        "students_placed": 251
+      },
+      {
+        "id": 46,
+        "college_id": 16,
+        "year": 2022,
+        "avg_package": 12.9,
+        "highest_package": 38.8,
+        "median_package": 9.7,
+        "placement_pct": 81.2,
+        "top_recruiters": [
+          "Microsoft",
+          "Google",
+          "Adobe",
+          "BCG",
+          "Flipkart"
+        ],
+        "students_placed": 243
+      }
+    ],
+    "reviews": [
+      {
+        "id": 44,
+        "college_id": 16,
+        "user_name": "Rahul S.",
+        "rating": 4,
+        "title": "Great college experience",
+        "pros": "Excellent faculty, great campus",
+        "cons": "Hostel food could improve",
+        "comment": "Had an amazing 4 years here. The faculty is supportive and placements are excellent.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 45,
+        "college_id": 16,
+        "user_name": "Priya M.",
+        "rating": 4,
+        "title": "Good academics, average infra",
+        "pros": "Strong academics, good peers",
+        "cons": "Infrastructure needs upgrade",
+        "comment": "Academics are top-notch but infrastructure needs some work.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 46,
+        "college_id": 16,
+        "user_name": "Arjun K.",
+        "rating": 4,
+        "title": "Wonderful campus life",
+        "pros": "Beautiful campus, active clubs",
+        "cons": "City is a bit remote",
+        "comment": "The campus life is vibrant with many cultural and tech fests.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 47,
+        "college_id": 16,
+        "user_name": "Sneha R.",
+        "rating": 4,
+        "title": "Placement powerhouse",
+        "pros": "Amazing placements, strong alumni",
+        "cons": "High pressure environment",
+        "comment": "If you want great placements, this is the place to be.",
+        "created_at": "2026-04-29 14:06:14"
+      }
+    ],
+    "cutoffs": [
+      {
+        "id": 63,
+        "college_id": 16,
+        "exam": "JEE Main",
+        "category": "General",
+        "min_rank": 1,
+        "max_rank": 11200,
+        "course": "CSE",
+        "year": 2024
+      },
+      {
+        "id": 64,
+        "college_id": 16,
+        "exam": "JEE Main",
+        "category": "General",
+        "min_rank": 11200,
+        "max_rank": 21200,
+        "course": "ECE",
+        "year": 2024
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "name": "NIT Calicut",
+    "short_name": "NIT Calicut",
+    "city": "Kozhikode",
+    "state": "Kerala",
+    "type": "Government",
+    "established": 1961,
+    "rating": 4.2,
+    "ranking": 15,
+    "description": "Top NIT in Kerala known for CS and ECE.",
+    "website": "https://www.nitc.ac.in",
+    "image_url": null,
+    "approved_by": "UGC, AICTE",
+    "campus_size": "250 acres",
+    "logo_emoji": "🏫",
+    "created_at": "2026-04-29 14:06:14",
+    "min_fees": 300000,
+    "max_fees": 550000,
+    "latest_avg_package": 14.9,
+    "latest_placement_pct": 75.1,
+    "review_count": 2,
+    "courses": [
+      {
+        "id": 72,
+        "college_id": 12,
+        "name": "Computer Science & Engineering",
+        "duration": "4 years",
+        "fees": 550000,
+        "seats": 150,
+        "degree": "B.Tech",
+        "specialization": "CSE"
+      },
+      {
+        "id": 75,
+        "college_id": 12,
+        "name": "Electrical Engineering",
+        "duration": "4 years",
+        "fees": 550000,
+        "seats": 90,
+        "degree": "B.Tech",
+        "specialization": "EE"
+      },
+      {
+        "id": 73,
+        "college_id": 12,
+        "name": "Electronics & Communication",
+        "duration": "4 years",
+        "fees": 550000,
+        "seats": 120,
+        "degree": "B.Tech",
+        "specialization": "ECE"
+      },
+      {
+        "id": 74,
+        "college_id": 12,
+        "name": "Mechanical Engineering",
+        "duration": "4 years",
+        "fees": 550000,
+        "seats": 120,
+        "degree": "B.Tech",
+        "specialization": "ME"
+      },
+      {
+        "id": 76,
+        "college_id": 12,
+        "name": "M.Tech Computer Science",
+        "duration": "2 years",
+        "fees": 300000,
+        "seats": 40,
+        "degree": "M.Tech",
+        "specialization": "CSE"
+      }
+    ],
+    "placements": [
+      {
+        "id": 36,
+        "college_id": 12,
+        "year": 2024,
+        "avg_package": 14.9,
+        "highest_package": 62.5,
+        "median_package": 11.2,
+        "placement_pct": 75.1,
+        "top_recruiters": [
+          "Intel",
+          "Google",
+          "TCS",
+          "Meta",
+          "Amazon",
+          "Adobe",
+          "Oracle"
+        ],
+        "students_placed": 225
+      },
+      {
+        "id": 35,
+        "college_id": 12,
+        "year": 2023,
+        "avg_package": 15.8,
+        "highest_package": 53.2,
+        "median_package": 11.9,
+        "placement_pct": 84,
+        "top_recruiters": [
+          "Goldman Sachs",
+          "Infosys",
+          "Flipkart",
+          "TCS",
+          "Intel",
+          "Samsung",
+          "Cisco"
+        ],
+        "students_placed": 251
+      },
+      {
+        "id": 34,
+        "college_id": 12,
+        "year": 2022,
+        "avg_package": 13.8,
+        "highest_package": 43,
+        "median_package": 10.4,
+        "placement_pct": 83.9,
+        "top_recruiters": [
+          "Google",
+          "Meta",
+          "Adobe",
+          "Apple",
+          "McKinsey",
+          "Goldman Sachs",
+          "Intel",
+          "BCG"
+        ],
+        "students_placed": 251
+      }
+    ],
+    "reviews": [
+      {
+        "id": 32,
+        "college_id": 12,
+        "user_name": "Rahul S.",
+        "rating": 5,
+        "title": "Great college experience",
+        "pros": "Excellent faculty, great campus",
+        "cons": "Hostel food could improve",
+        "comment": "Had an amazing 4 years here. The faculty is supportive and placements are excellent.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 33,
+        "college_id": 12,
+        "user_name": "Priya M.",
+        "rating": 5,
+        "title": "Good academics, average infra",
+        "pros": "Strong academics, good peers",
+        "cons": "Infrastructure needs upgrade",
+        "comment": "Academics are top-notch but infrastructure needs some work.",
+        "created_at": "2026-04-29 14:06:14"
+      }
+    ],
+    "cutoffs": [
+      {
+        "id": 53,
+        "college_id": 12,
+        "exam": "JEE Main",
+        "category": "General",
+        "min_rank": 1,
+        "max_rank": 6000,
+        "course": "CSE",
+        "year": 2024
+      },
+      {
+        "id": 54,
+        "college_id": 12,
+        "exam": "JEE Main",
+        "category": "General",
+        "min_rank": 6000,
+        "max_rank": 9000,
+        "course": "ECE",
+        "year": 2024
+      },
+      {
+        "id": 55,
+        "college_id": 12,
+        "exam": "JEE Main",
+        "category": "General",
+        "min_rank": 9000,
+        "max_rank": 14000,
+        "course": "ME",
+        "year": 2024
+      },
+      {
+        "id": 56,
+        "college_id": 12,
+        "exam": "JEE Main",
+        "category": "OBC",
+        "min_rank": 1,
+        "max_rank": 8000,
+        "course": "CSE",
+        "year": 2024
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "name": "IIIT Hyderabad",
+    "short_name": "IIIT Hyderabad",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "type": "Deemed",
+    "established": 1998,
+    "rating": 4.6,
+    "ranking": 16,
+    "description": "Research-driven institute specializing in IT and CS.",
+    "website": "https://www.iiit.ac.in",
+    "image_url": null,
+    "approved_by": "UGC",
+    "campus_size": "66 acres",
+    "logo_emoji": "💻",
+    "created_at": "2026-04-29 14:06:14",
+    "min_fees": 400000,
+    "max_fees": 1000000,
+    "latest_avg_package": 22,
+    "latest_placement_pct": 93.9,
+    "review_count": 2,
+    "courses": [
+      {
+        "id": 101,
+        "college_id": 17,
+        "name": "Chemical Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 60,
+        "degree": "B.Tech",
+        "specialization": "CH"
+      },
+      {
+        "id": 100,
+        "college_id": 17,
+        "name": "Civil Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 80,
+        "degree": "B.Tech",
+        "specialization": "CE"
+      },
+      {
+        "id": 97,
+        "college_id": 17,
+        "name": "Computer Science & Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 120,
+        "degree": "B.Tech",
+        "specialization": "CSE"
+      },
+      {
+        "id": 98,
+        "college_id": 17,
+        "name": "Electrical Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 100,
+        "degree": "B.Tech",
+        "specialization": "EE"
+      },
+      {
+        "id": 99,
+        "college_id": 17,
+        "name": "Mechanical Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 100,
+        "degree": "B.Tech",
+        "specialization": "ME"
+      },
+      {
+        "id": 102,
+        "college_id": 17,
+        "name": "M.Tech Computer Science",
+        "duration": "2 years",
+        "fees": 400000,
+        "seats": 50,
+        "degree": "M.Tech",
+        "specialization": "CSE"
+      },
+      {
+        "id": 103,
+        "college_id": 17,
+        "name": "MBA",
+        "duration": "2 years",
+        "fees": 1000000,
+        "seats": 60,
+        "degree": "MBA",
+        "specialization": "Management"
+      }
+    ],
+    "placements": [
+      {
+        "id": 51,
+        "college_id": 17,
+        "year": 2024,
+        "avg_package": 22,
+        "highest_package": 64.3,
+        "median_package": 16.5,
+        "placement_pct": 93.9,
+        "top_recruiters": [
+          "Google",
+          "Intel",
+          "Goldman Sachs",
+          "Flipkart",
+          "Microsoft",
+          "Deloitte"
+        ],
+        "students_placed": 281
+      },
+      {
+        "id": 50,
+        "college_id": 17,
+        "year": 2023,
+        "avg_package": 23.3,
+        "highest_package": 62.9,
+        "median_package": 17.5,
+        "placement_pct": 99.2,
+        "top_recruiters": [
+          "McKinsey",
+          "Google",
+          "Intel",
+          "BCG",
+          "JP Morgan"
+        ],
+        "students_placed": 297
+      },
+      {
+        "id": 49,
+        "college_id": 17,
+        "year": 2022,
+        "avg_package": 26.1,
+        "highest_package": 85.8,
+        "median_package": 19.6,
+        "placement_pct": 88.8,
+        "top_recruiters": [
+          "Wipro",
+          "Flipkart",
+          "TCS",
+          "Goldman Sachs",
+          "Samsung",
+          "Walmart",
+          "BCG"
+        ],
+        "students_placed": 266
+      }
+    ],
+    "reviews": [
+      {
+        "id": 48,
+        "college_id": 17,
+        "user_name": "Rahul S.",
+        "rating": 5,
+        "title": "Great college experience",
+        "pros": "Excellent faculty, great campus",
+        "cons": "Hostel food could improve",
+        "comment": "Had an amazing 4 years here. The faculty is supportive and placements are excellent.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 49,
+        "college_id": 17,
+        "user_name": "Priya M.",
+        "rating": 5,
+        "title": "Good academics, average infra",
+        "pros": "Strong academics, good peers",
+        "cons": "Infrastructure needs upgrade",
+        "comment": "Academics are top-notch but infrastructure needs some work.",
+        "created_at": "2026-04-29 14:06:14"
+      }
+    ],
+    "cutoffs": [
+      {
+        "id": 65,
+        "college_id": 17,
+        "exam": "JEE Advanced",
+        "category": "General",
+        "min_rank": 1,
+        "max_rank": 1280,
+        "course": "CSE",
+        "year": 2024
+      },
+      {
+        "id": 66,
+        "college_id": 17,
+        "exam": "JEE Advanced",
+        "category": "General",
+        "min_rank": 1280,
+        "max_rank": 1780,
+        "course": "ECE",
+        "year": 2024
+      },
+      {
+        "id": 67,
+        "college_id": 17,
+        "exam": "JEE Advanced",
+        "category": "General",
+        "min_rank": 1780,
+        "max_rank": 2780,
+        "course": "ME",
+        "year": 2024
+      },
+      {
+        "id": 68,
+        "college_id": 17,
+        "exam": "JEE Advanced",
+        "category": "OBC",
+        "min_rank": 1,
+        "max_rank": 1580,
+        "course": "CSE",
+        "year": 2024
+      },
+      {
+        "id": 69,
+        "college_id": 17,
+        "exam": "JEE Advanced",
+        "category": "SC",
+        "min_rank": 1,
+        "max_rank": 2080,
+        "course": "CSE",
+        "year": 2024
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Jadavpur University",
+    "short_name": "Jadavpur Univ",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "type": "Government",
+    "established": 1955,
+    "rating": 4.4,
+    "ranking": 17,
+    "description": "Prestigious state university known for engineering excellence.",
+    "website": "http://www.jaduniv.edu.in",
+    "image_url": null,
+    "approved_by": "UGC, NAAC",
+    "campus_size": "100 acres",
+    "logo_emoji": "🏛️",
+    "created_at": "2026-04-29 14:06:14",
+    "min_fees": 1300000,
+    "max_fees": 2000000,
+    "latest_avg_package": 10.4,
+    "latest_placement_pct": 79.8,
+    "review_count": 3,
+    "courses": [
+      {
+        "id": 109,
+        "college_id": 19,
+        "name": "Computer Science & Engineering",
+        "duration": "4 years",
+        "fees": 1600000,
+        "seats": 200,
+        "degree": "B.Tech",
+        "specialization": "CSE"
+      },
+      {
+        "id": 110,
+        "college_id": 19,
+        "name": "Electronics & Communication",
+        "duration": "4 years",
+        "fees": 1400000,
+        "seats": 150,
+        "degree": "B.Tech",
+        "specialization": "ECE"
+      },
+      {
+        "id": 112,
+        "college_id": 19,
+        "name": "Information Technology",
+        "duration": "4 years",
+        "fees": 1500000,
+        "seats": 100,
+        "degree": "B.Tech",
+        "specialization": "IT"
+      },
+      {
+        "id": 111,
+        "college_id": 19,
+        "name": "Mechanical Engineering",
+        "duration": "4 years",
+        "fees": 1300000,
+        "seats": 120,
+        "degree": "B.Tech",
+        "specialization": "ME"
+      },
+      {
+        "id": 113,
+        "college_id": 19,
+        "name": "MBA",
+        "duration": "2 years",
+        "fees": 2000000,
+        "seats": 80,
+        "degree": "MBA",
+        "specialization": "Management"
+      }
+    ],
+    "placements": [
+      {
+        "id": 57,
+        "college_id": 19,
+        "year": 2024,
+        "avg_package": 10.4,
+        "highest_package": 38.6,
+        "median_package": 7.8,
+        "placement_pct": 79.8,
+        "top_recruiters": [
+          "Microsoft",
+          "Amazon",
+          "Intel",
+          "Samsung",
+          "Cisco",
+          "TCS"
+        ],
+        "students_placed": 239
+      },
+      {
+        "id": 56,
+        "college_id": 19,
+        "year": 2023,
+        "avg_package": 10.1,
+        "highest_package": 44.5,
+        "median_package": 7.6,
+        "placement_pct": 88.5,
+        "top_recruiters": [
+          "Meta",
+          "Amazon",
+          "Goldman Sachs",
+          "Microsoft",
+          "TCS",
+          "Adobe",
+          "Deloitte",
+          "Samsung"
+        ],
+        "students_placed": 265
+      },
+      {
+        "id": 55,
+        "college_id": 19,
+        "year": 2022,
+        "avg_package": 14.9,
+        "highest_package": 37.8,
+        "median_package": 11.2,
+        "placement_pct": 75.4,
+        "top_recruiters": [
+          "TCS",
+          "Walmart",
+          "Google",
+          "Cisco",
+          "Flipkart",
+          "Apple"
+        ],
+        "students_placed": 226
+      }
+    ],
+    "reviews": [
+      {
+        "id": 54,
+        "college_id": 19,
+        "user_name": "Rahul S.",
+        "rating": 5,
+        "title": "Great college experience",
+        "pros": "Excellent faculty, great campus",
+        "cons": "Hostel food could improve",
+        "comment": "Had an amazing 4 years here. The faculty is supportive and placements are excellent.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 55,
+        "college_id": 19,
+        "user_name": "Priya M.",
+        "rating": 4,
+        "title": "Good academics, average infra",
+        "pros": "Strong academics, good peers",
+        "cons": "Infrastructure needs upgrade",
+        "comment": "Academics are top-notch but infrastructure needs some work.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 56,
+        "college_id": 19,
+        "user_name": "Arjun K.",
+        "rating": 5,
+        "title": "Wonderful campus life",
+        "pros": "Beautiful campus, active clubs",
+        "cons": "City is a bit remote",
+        "comment": "The campus life is vibrant with many cultural and tech fests.",
+        "created_at": "2026-04-29 14:06:14"
+      }
+    ],
+    "cutoffs": [
+      {
+        "id": 72,
+        "college_id": 19,
+        "exam": "JEE Main",
+        "category": "General",
+        "min_rank": 1,
+        "max_rank": 13600,
+        "course": "CSE",
+        "year": 2024
+      },
+      {
+        "id": 73,
+        "college_id": 19,
+        "exam": "JEE Main",
+        "category": "General",
+        "min_rank": 13600,
+        "max_rank": 23600,
+        "course": "ECE",
+        "year": 2024
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Delhi Technological University",
+    "short_name": "DTU Delhi",
+    "city": "New Delhi",
+    "state": "Delhi",
+    "type": "Government",
+    "established": 1941,
+    "rating": 4.3,
+    "ranking": 18,
+    "description": "Premier state technical university formerly known as DCE.",
+    "website": "http://dtu.ac.in",
+    "image_url": null,
+    "approved_by": "UGC, AICTE",
+    "campus_size": "164 acres",
+    "logo_emoji": "🏛️",
+    "created_at": "2026-04-29 14:06:14",
+    "min_fees": 1300000,
+    "max_fees": 2000000,
+    "latest_avg_package": 13.4,
+    "latest_placement_pct": 88.4,
+    "review_count": 4,
+    "courses": [
+      {
+        "id": 104,
+        "college_id": 18,
+        "name": "Computer Science & Engineering",
+        "duration": "4 years",
+        "fees": 1600000,
+        "seats": 200,
+        "degree": "B.Tech",
+        "specialization": "CSE"
+      },
+      {
+        "id": 105,
+        "college_id": 18,
+        "name": "Electronics & Communication",
+        "duration": "4 years",
+        "fees": 1400000,
+        "seats": 150,
+        "degree": "B.Tech",
+        "specialization": "ECE"
+      },
+      {
+        "id": 107,
+        "college_id": 18,
+        "name": "Information Technology",
+        "duration": "4 years",
+        "fees": 1500000,
+        "seats": 100,
+        "degree": "B.Tech",
+        "specialization": "IT"
+      },
+      {
+        "id": 106,
+        "college_id": 18,
+        "name": "Mechanical Engineering",
+        "duration": "4 years",
+        "fees": 1300000,
+        "seats": 120,
+        "degree": "B.Tech",
+        "specialization": "ME"
+      },
+      {
+        "id": 108,
+        "college_id": 18,
+        "name": "MBA",
+        "duration": "2 years",
+        "fees": 2000000,
+        "seats": 80,
+        "degree": "MBA",
+        "specialization": "Management"
+      }
+    ],
+    "placements": [
+      {
+        "id": 54,
+        "college_id": 18,
+        "year": 2024,
+        "avg_package": 13.4,
+        "highest_package": 68.7,
+        "median_package": 10.1,
+        "placement_pct": 88.4,
+        "top_recruiters": [
+          "Microsoft",
+          "Intel",
+          "TCS",
+          "Deloitte",
+          "Amazon",
+          "Meta",
+          "McKinsey"
+        ],
+        "students_placed": 265
+      },
+      {
+        "id": 53,
+        "college_id": 18,
+        "year": 2023,
+        "avg_package": 12.3,
+        "highest_package": 51.6,
+        "median_package": 9.2,
+        "placement_pct": 81.4,
+        "top_recruiters": [
+          "Cisco",
+          "Infosys",
+          "JP Morgan",
+          "Amazon",
+          "Apple",
+          "Microsoft",
+          "Google"
+        ],
+        "students_placed": 244
+      },
+      {
+        "id": 52,
+        "college_id": 18,
+        "year": 2022,
+        "avg_package": 17.8,
+        "highest_package": 94.2,
+        "median_package": 13.4,
+        "placement_pct": 86,
+        "top_recruiters": [
+          "Samsung",
+          "McKinsey",
+          "Amazon",
+          "BCG",
+          "Meta",
+          "Microsoft",
+          "Goldman Sachs",
+          "Cisco",
+          "Wipro",
+          "Adobe",
+          "JP Morgan",
+          "Walmart"
+        ],
+        "students_placed": 257
+      }
+    ],
+    "reviews": [
+      {
+        "id": 50,
+        "college_id": 18,
+        "user_name": "Rahul S.",
+        "rating": 5,
+        "title": "Great college experience",
+        "pros": "Excellent faculty, great campus",
+        "cons": "Hostel food could improve",
+        "comment": "Had an amazing 4 years here. The faculty is supportive and placements are excellent.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 51,
+        "college_id": 18,
+        "user_name": "Priya M.",
+        "rating": 4,
+        "title": "Good academics, average infra",
+        "pros": "Strong academics, good peers",
+        "cons": "Infrastructure needs upgrade",
+        "comment": "Academics are top-notch but infrastructure needs some work.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 52,
+        "college_id": 18,
+        "user_name": "Arjun K.",
+        "rating": 4,
+        "title": "Wonderful campus life",
+        "pros": "Beautiful campus, active clubs",
+        "cons": "City is a bit remote",
+        "comment": "The campus life is vibrant with many cultural and tech fests.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 53,
+        "college_id": 18,
+        "user_name": "Sneha R.",
+        "rating": 4,
+        "title": "Placement powerhouse",
+        "pros": "Amazing placements, strong alumni",
+        "cons": "High pressure environment",
+        "comment": "If you want great placements, this is the place to be.",
+        "created_at": "2026-04-29 14:06:14"
+      }
+    ],
+    "cutoffs": [
+      {
+        "id": 70,
+        "college_id": 18,
+        "exam": "JEE Main",
+        "category": "General",
+        "min_rank": 1,
+        "max_rank": 14400,
+        "course": "CSE",
+        "year": 2024
+      },
+      {
+        "id": 71,
+        "college_id": 18,
+        "exam": "JEE Main",
+        "category": "General",
+        "min_rank": 14400,
+        "max_rank": 24400,
+        "course": "ECE",
+        "year": 2024
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "name": "SRM Institute of Science and Technology",
+    "short_name": "SRM Chennai",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Deemed",
+    "established": 1985,
+    "rating": 4,
+    "ranking": 19,
+    "description": "Leading private university with multiple campuses.",
+    "website": "https://www.srmist.edu.in",
+    "image_url": null,
+    "approved_by": "UGC, NAAC A++",
+    "campus_size": "250 acres",
+    "logo_emoji": "⭐",
+    "created_at": "2026-04-29 14:06:14",
+    "min_fees": 1300000,
+    "max_fees": 2000000,
+    "latest_avg_package": 14.9,
+    "latest_placement_pct": 78,
+    "review_count": 3,
+    "courses": [
+      {
+        "id": 87,
+        "college_id": 15,
+        "name": "Computer Science & Engineering",
+        "duration": "4 years",
+        "fees": 1600000,
+        "seats": 200,
+        "degree": "B.Tech",
+        "specialization": "CSE"
+      },
+      {
+        "id": 88,
+        "college_id": 15,
+        "name": "Electronics & Communication",
+        "duration": "4 years",
+        "fees": 1400000,
+        "seats": 150,
+        "degree": "B.Tech",
+        "specialization": "ECE"
+      },
+      {
+        "id": 90,
+        "college_id": 15,
+        "name": "Information Technology",
+        "duration": "4 years",
+        "fees": 1500000,
+        "seats": 100,
+        "degree": "B.Tech",
+        "specialization": "IT"
+      },
+      {
+        "id": 89,
+        "college_id": 15,
+        "name": "Mechanical Engineering",
+        "duration": "4 years",
+        "fees": 1300000,
+        "seats": 120,
+        "degree": "B.Tech",
+        "specialization": "ME"
+      },
+      {
+        "id": 91,
+        "college_id": 15,
+        "name": "MBA",
+        "duration": "2 years",
+        "fees": 2000000,
+        "seats": 80,
+        "degree": "MBA",
+        "specialization": "Management"
+      }
+    ],
+    "placements": [
+      {
+        "id": 45,
+        "college_id": 15,
+        "year": 2024,
+        "avg_package": 14.9,
+        "highest_package": 58.3,
+        "median_package": 11.2,
+        "placement_pct": 78,
+        "top_recruiters": [
+          "Flipkart",
+          "Meta",
+          "Amazon",
+          "Microsoft",
+          "Adobe",
+          "Deloitte",
+          "Samsung"
+        ],
+        "students_placed": 234
+      },
+      {
+        "id": 44,
+        "college_id": 15,
+        "year": 2023,
+        "avg_package": 15.6,
+        "highest_package": 61.9,
+        "median_package": 11.7,
+        "placement_pct": 75.2,
+        "top_recruiters": [
+          "Infosys",
+          "Google",
+          "Flipkart",
+          "Meta",
+          "TCS",
+          "Oracle",
+          "Wipro",
+          "Deloitte",
+          "Cisco",
+          "Goldman Sachs"
+        ],
+        "students_placed": 225
+      },
+      {
+        "id": 43,
+        "college_id": 15,
+        "year": 2022,
+        "avg_package": 12.6,
+        "highest_package": 56.5,
+        "median_package": 9.5,
+        "placement_pct": 89.3,
+        "top_recruiters": [
+          "Cisco",
+          "Google",
+          "JP Morgan",
+          "Microsoft",
+          "TCS",
+          "Oracle"
+        ],
+        "students_placed": 267
+      }
+    ],
+    "reviews": [
+      {
+        "id": 41,
+        "college_id": 15,
+        "user_name": "Rahul S.",
+        "rating": 4,
+        "title": "Great college experience",
+        "pros": "Excellent faculty, great campus",
+        "cons": "Hostel food could improve",
+        "comment": "Had an amazing 4 years here. The faculty is supportive and placements are excellent.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 42,
+        "college_id": 15,
+        "user_name": "Priya M.",
+        "rating": 4,
+        "title": "Good academics, average infra",
+        "pros": "Strong academics, good peers",
+        "cons": "Infrastructure needs upgrade",
+        "comment": "Academics are top-notch but infrastructure needs some work.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 43,
+        "college_id": 15,
+        "user_name": "Arjun K.",
+        "rating": 4,
+        "title": "Wonderful campus life",
+        "pros": "Beautiful campus, active clubs",
+        "cons": "City is a bit remote",
+        "comment": "The campus life is vibrant with many cultural and tech fests.",
+        "created_at": "2026-04-29 14:06:14"
+      }
+    ],
+    "cutoffs": [
+      {
+        "id": 61,
+        "college_id": 15,
+        "exam": "JEE Main",
+        "category": "General",
+        "min_rank": 1,
+        "max_rank": 15200,
+        "course": "CSE",
+        "year": 2024
+      },
+      {
+        "id": 62,
+        "college_id": 15,
+        "exam": "JEE Main",
+        "category": "General",
+        "min_rank": 15200,
+        "max_rank": 25200,
+        "course": "ECE",
+        "year": 2024
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Anna University",
+    "short_name": "Anna Univ",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "established": 1978,
+    "rating": 4.1,
+    "ranking": 20,
+    "description": "Major technical university affiliated to many engineering colleges.",
+    "website": "https://www.annauniv.edu",
+    "image_url": null,
+    "approved_by": "UGC, AICTE",
+    "campus_size": "100 acres",
+    "logo_emoji": "🏛️",
+    "created_at": "2026-04-29 14:06:14",
+    "min_fees": 1300000,
+    "max_fees": 2000000,
+    "latest_avg_package": 16.9,
+    "latest_placement_pct": 77.2,
+    "review_count": 3,
+    "courses": [
+      {
+        "id": 114,
+        "college_id": 20,
+        "name": "Computer Science & Engineering",
+        "duration": "4 years",
+        "fees": 1600000,
+        "seats": 200,
+        "degree": "B.Tech",
+        "specialization": "CSE"
+      },
+      {
+        "id": 115,
+        "college_id": 20,
+        "name": "Electronics & Communication",
+        "duration": "4 years",
+        "fees": 1400000,
+        "seats": 150,
+        "degree": "B.Tech",
+        "specialization": "ECE"
+      },
+      {
+        "id": 117,
+        "college_id": 20,
+        "name": "Information Technology",
+        "duration": "4 years",
+        "fees": 1500000,
+        "seats": 100,
+        "degree": "B.Tech",
+        "specialization": "IT"
+      },
+      {
+        "id": 116,
+        "college_id": 20,
+        "name": "Mechanical Engineering",
+        "duration": "4 years",
+        "fees": 1300000,
+        "seats": 120,
+        "degree": "B.Tech",
+        "specialization": "ME"
+      },
+      {
+        "id": 118,
+        "college_id": 20,
+        "name": "MBA",
+        "duration": "2 years",
+        "fees": 2000000,
+        "seats": 80,
+        "degree": "MBA",
+        "specialization": "Management"
+      }
+    ],
+    "placements": [
+      {
+        "id": 60,
+        "college_id": 20,
+        "year": 2024,
+        "avg_package": 16.9,
+        "highest_package": 74.9,
+        "median_package": 12.7,
+        "placement_pct": 77.2,
+        "top_recruiters": [
+          "Apple",
+          "Cisco",
+          "Google",
+          "Goldman Sachs",
+          "Adobe",
+          "Flipkart",
+          "TCS",
+          "Wipro",
+          "Microsoft",
+          "Amazon",
+          "BCG",
+          "Meta"
+        ],
+        "students_placed": 231
+      },
+      {
+        "id": 59,
+        "college_id": 20,
+        "year": 2023,
+        "avg_package": 11.9,
+        "highest_package": 65.2,
+        "median_package": 8.9,
+        "placement_pct": 89.1,
+        "top_recruiters": [
+          "Flipkart",
+          "Google",
+          "Meta",
+          "Deloitte",
+          "Infosys"
+        ],
+        "students_placed": 267
+      },
+      {
+        "id": 58,
+        "college_id": 20,
+        "year": 2022,
+        "avg_package": 13.8,
+        "highest_package": 62.4,
+        "median_package": 10.4,
+        "placement_pct": 87.8,
+        "top_recruiters": [
+          "Flipkart",
+          "Intel",
+          "McKinsey",
+          "Oracle",
+          "Adobe",
+          "Deloitte"
+        ],
+        "students_placed": 263
+      }
+    ],
+    "reviews": [
+      {
+        "id": 57,
+        "college_id": 20,
+        "user_name": "Rahul S.",
+        "rating": 4,
+        "title": "Great college experience",
+        "pros": "Excellent faculty, great campus",
+        "cons": "Hostel food could improve",
+        "comment": "Had an amazing 4 years here. The faculty is supportive and placements are excellent.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 58,
+        "college_id": 20,
+        "user_name": "Priya M.",
+        "rating": 4,
+        "title": "Good academics, average infra",
+        "pros": "Strong academics, good peers",
+        "cons": "Infrastructure needs upgrade",
+        "comment": "Academics are top-notch but infrastructure needs some work.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 59,
+        "college_id": 20,
+        "user_name": "Arjun K.",
+        "rating": 4,
+        "title": "Wonderful campus life",
+        "pros": "Beautiful campus, active clubs",
+        "cons": "City is a bit remote",
+        "comment": "The campus life is vibrant with many cultural and tech fests.",
+        "created_at": "2026-04-29 14:06:14"
+      }
+    ],
+    "cutoffs": [
+      {
+        "id": 74,
+        "college_id": 20,
+        "exam": "JEE Main",
+        "category": "General",
+        "min_rank": 1,
+        "max_rank": 16000,
+        "course": "CSE",
+        "year": 2024
+      },
+      {
+        "id": 75,
+        "college_id": 20,
+        "exam": "JEE Main",
+        "category": "General",
+        "min_rank": 16000,
+        "max_rank": 26000,
+        "course": "ECE",
+        "year": 2024
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "name": "NIT Rourkela",
+    "short_name": "NIT Rourkela",
+    "city": "Rourkela",
+    "state": "Odisha",
+    "type": "Government",
+    "established": 1961,
+    "rating": 4.2,
+    "ranking": 21,
+    "description": "Top NIT in Eastern India with modern facilities.",
+    "website": "https://www.nitrkl.ac.in",
+    "image_url": null,
+    "approved_by": "UGC, AICTE",
+    "campus_size": "640 acres",
+    "logo_emoji": "🏫",
+    "created_at": "2026-04-29 14:06:14",
+    "min_fees": 300000,
+    "max_fees": 550000,
+    "latest_avg_package": 10.1,
+    "latest_placement_pct": 80.5,
+    "review_count": 2,
+    "courses": [
+      {
+        "id": 141,
+        "college_id": 25,
+        "name": "Computer Science & Engineering",
+        "duration": "4 years",
+        "fees": 550000,
+        "seats": 150,
+        "degree": "B.Tech",
+        "specialization": "CSE"
+      },
+      {
+        "id": 144,
+        "college_id": 25,
+        "name": "Electrical Engineering",
+        "duration": "4 years",
+        "fees": 550000,
+        "seats": 90,
+        "degree": "B.Tech",
+        "specialization": "EE"
+      },
+      {
+        "id": 142,
+        "college_id": 25,
+        "name": "Electronics & Communication",
+        "duration": "4 years",
+        "fees": 550000,
+        "seats": 120,
+        "degree": "B.Tech",
+        "specialization": "ECE"
+      },
+      {
+        "id": 143,
+        "college_id": 25,
+        "name": "Mechanical Engineering",
+        "duration": "4 years",
+        "fees": 550000,
+        "seats": 120,
+        "degree": "B.Tech",
+        "specialization": "ME"
+      },
+      {
+        "id": 145,
+        "college_id": 25,
+        "name": "M.Tech Computer Science",
+        "duration": "2 years",
+        "fees": 300000,
+        "seats": 40,
+        "degree": "M.Tech",
+        "specialization": "CSE"
+      }
+    ],
+    "placements": [
+      {
+        "id": 75,
+        "college_id": 25,
+        "year": 2024,
+        "avg_package": 10.1,
+        "highest_package": 28.6,
+        "median_package": 7.6,
+        "placement_pct": 80.5,
+        "top_recruiters": [
+          "Flipkart",
+          "TCS",
+          "Google",
+          "Wipro",
+          "Microsoft",
+          "Oracle",
+          "JP Morgan",
+          "BCG",
+          "Adobe"
+        ],
+        "students_placed": 241
+      },
+      {
+        "id": 74,
+        "college_id": 25,
+        "year": 2023,
+        "avg_package": 14.7,
+        "highest_package": 59.7,
+        "median_package": 11,
+        "placement_pct": 79,
+        "top_recruiters": [
+          "TCS",
+          "Cisco",
+          "Samsung",
+          "Apple",
+          "Deloitte",
+          "Walmart",
+          "Google",
+          "Flipkart",
+          "Microsoft",
+          "Infosys"
+        ],
+        "students_placed": 236
+      },
+      {
+        "id": 73,
+        "college_id": 25,
+        "year": 2022,
+        "avg_package": 13.8,
+        "highest_package": 37.7,
+        "median_package": 10.4,
+        "placement_pct": 84.1,
+        "top_recruiters": [
+          "Oracle",
+          "Infosys",
+          "Flipkart",
+          "Microsoft",
+          "Apple",
+          "JP Morgan",
+          "Intel",
+          "Samsung",
+          "Google",
+          "McKinsey",
+          "TCS",
+          "Cisco"
+        ],
+        "students_placed": 252
+      }
+    ],
+    "reviews": [
+      {
+        "id": 74,
+        "college_id": 25,
+        "user_name": "Rahul S.",
+        "rating": 4,
+        "title": "Great college experience",
+        "pros": "Excellent faculty, great campus",
+        "cons": "Hostel food could improve",
+        "comment": "Had an amazing 4 years here. The faculty is supportive and placements are excellent.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 75,
+        "college_id": 25,
+        "user_name": "Priya M.",
+        "rating": 4,
+        "title": "Good academics, average infra",
+        "pros": "Strong academics, good peers",
+        "cons": "Infrastructure needs upgrade",
+        "comment": "Academics are top-notch but infrastructure needs some work.",
+        "created_at": "2026-04-29 14:06:14"
+      }
+    ],
+    "cutoffs": [
+      {
+        "id": 87,
+        "college_id": 25,
+        "exam": "JEE Main",
+        "category": "General",
+        "min_rank": 1,
+        "max_rank": 8400,
+        "course": "CSE",
+        "year": 2024
+      },
+      {
+        "id": 88,
+        "college_id": 25,
+        "exam": "JEE Main",
+        "category": "General",
+        "min_rank": 8400,
+        "max_rank": 11400,
+        "course": "ECE",
+        "year": 2024
+      },
+      {
+        "id": 89,
+        "college_id": 25,
+        "exam": "JEE Main",
+        "category": "General",
+        "min_rank": 11400,
+        "max_rank": 16400,
+        "course": "ME",
+        "year": 2024
+      },
+      {
+        "id": 90,
+        "college_id": 25,
+        "exam": "JEE Main",
+        "category": "OBC",
+        "min_rank": 1,
+        "max_rank": 10400,
+        "course": "CSE",
+        "year": 2024
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Thapar Institute of Engineering",
+    "short_name": "Thapar Univ",
+    "city": "Patiala",
+    "state": "Punjab",
+    "type": "Deemed",
+    "established": 1956,
+    "rating": 4.1,
+    "ranking": 22,
+    "description": "Top engineering institute in North India.",
+    "website": "https://www.thapar.edu",
+    "image_url": null,
+    "approved_by": "UGC",
+    "campus_size": "250 acres",
+    "logo_emoji": "⭐",
+    "created_at": "2026-04-29 14:06:14",
+    "min_fees": 1300000,
+    "max_fees": 2000000,
+    "latest_avg_package": 10.6,
+    "latest_placement_pct": 79.9,
+    "review_count": 4,
+    "courses": [
+      {
+        "id": 119,
+        "college_id": 21,
+        "name": "Computer Science & Engineering",
+        "duration": "4 years",
+        "fees": 1600000,
+        "seats": 200,
+        "degree": "B.Tech",
+        "specialization": "CSE"
+      },
+      {
+        "id": 120,
+        "college_id": 21,
+        "name": "Electronics & Communication",
+        "duration": "4 years",
+        "fees": 1400000,
+        "seats": 150,
+        "degree": "B.Tech",
+        "specialization": "ECE"
+      },
+      {
+        "id": 122,
+        "college_id": 21,
+        "name": "Information Technology",
+        "duration": "4 years",
+        "fees": 1500000,
+        "seats": 100,
+        "degree": "B.Tech",
+        "specialization": "IT"
+      },
+      {
+        "id": 121,
+        "college_id": 21,
+        "name": "Mechanical Engineering",
+        "duration": "4 years",
+        "fees": 1300000,
+        "seats": 120,
+        "degree": "B.Tech",
+        "specialization": "ME"
+      },
+      {
+        "id": 123,
+        "college_id": 21,
+        "name": "MBA",
+        "duration": "2 years",
+        "fees": 2000000,
+        "seats": 80,
+        "degree": "MBA",
+        "specialization": "Management"
+      }
+    ],
+    "placements": [
+      {
+        "id": 63,
+        "college_id": 21,
+        "year": 2024,
+        "avg_package": 10.6,
+        "highest_package": 35.7,
+        "median_package": 8,
+        "placement_pct": 79.9,
+        "top_recruiters": [
+          "TCS",
+          "Walmart",
+          "Google",
+          "McKinsey",
+          "Infosys"
+        ],
+        "students_placed": 239
+      },
+      {
+        "id": 62,
+        "college_id": 21,
+        "year": 2023,
+        "avg_package": 12,
+        "highest_package": 54.9,
+        "median_package": 9,
+        "placement_pct": 78.7,
+        "top_recruiters": [
+          "Amazon",
+          "JP Morgan",
+          "Oracle",
+          "TCS",
+          "Samsung",
+          "Wipro",
+          "McKinsey"
+        ],
+        "students_placed": 236
+      },
+      {
+        "id": 61,
+        "college_id": 21,
+        "year": 2022,
+        "avg_package": 12.4,
+        "highest_package": 51.2,
+        "median_package": 9.3,
+        "placement_pct": 75.3,
+        "top_recruiters": [
+          "Samsung",
+          "Amazon",
+          "Meta",
+          "Intel",
+          "Cisco",
+          "BCG",
+          "Infosys",
+          "Flipkart",
+          "Apple"
+        ],
+        "students_placed": 225
+      }
+    ],
+    "reviews": [
+      {
+        "id": 60,
+        "college_id": 21,
+        "user_name": "Rahul S.",
+        "rating": 4,
+        "title": "Great college experience",
+        "pros": "Excellent faculty, great campus",
+        "cons": "Hostel food could improve",
+        "comment": "Had an amazing 4 years here. The faculty is supportive and placements are excellent.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 61,
+        "college_id": 21,
+        "user_name": "Priya M.",
+        "rating": 4,
+        "title": "Good academics, average infra",
+        "pros": "Strong academics, good peers",
+        "cons": "Infrastructure needs upgrade",
+        "comment": "Academics are top-notch but infrastructure needs some work.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 62,
+        "college_id": 21,
+        "user_name": "Arjun K.",
+        "rating": 4,
+        "title": "Wonderful campus life",
+        "pros": "Beautiful campus, active clubs",
+        "cons": "City is a bit remote",
+        "comment": "The campus life is vibrant with many cultural and tech fests.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 63,
+        "college_id": 21,
+        "user_name": "Sneha R.",
+        "rating": 4,
+        "title": "Placement powerhouse",
+        "pros": "Amazing placements, strong alumni",
+        "cons": "High pressure environment",
+        "comment": "If you want great placements, this is the place to be.",
+        "created_at": "2026-04-29 14:06:14"
+      }
+    ],
+    "cutoffs": [
+      {
+        "id": 76,
+        "college_id": 21,
+        "exam": "JEE Main",
+        "category": "General",
+        "min_rank": 1,
+        "max_rank": 17600,
+        "course": "CSE",
+        "year": 2024
+      },
+      {
+        "id": 77,
+        "college_id": 21,
+        "exam": "JEE Main",
+        "category": "General",
+        "min_rank": 17600,
+        "max_rank": 27600,
+        "course": "ECE",
+        "year": 2024
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "name": "IIIT Allahabad",
+    "short_name": "IIIT Allahabad",
+    "city": "Prayagraj",
+    "state": "Uttar Pradesh",
+    "type": "Deemed",
+    "established": 1999,
+    "rating": 4.3,
+    "ranking": 23,
+    "description": "Premier IIIT focused on IT education and research.",
+    "website": "https://www.iiita.ac.in",
+    "image_url": null,
+    "approved_by": "UGC",
+    "campus_size": "100 acres",
+    "logo_emoji": "💻",
+    "created_at": "2026-04-29 14:06:14",
+    "min_fees": 400000,
+    "max_fees": 1000000,
+    "latest_avg_package": 13.1,
+    "latest_placement_pct": 84.9,
+    "review_count": 3,
+    "courses": [
+      {
+        "id": 150,
+        "college_id": 26,
+        "name": "Chemical Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 60,
+        "degree": "B.Tech",
+        "specialization": "CH"
+      },
+      {
+        "id": 149,
+        "college_id": 26,
+        "name": "Civil Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 80,
+        "degree": "B.Tech",
+        "specialization": "CE"
+      },
+      {
+        "id": 146,
+        "college_id": 26,
+        "name": "Computer Science & Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 120,
+        "degree": "B.Tech",
+        "specialization": "CSE"
+      },
+      {
+        "id": 147,
+        "college_id": 26,
+        "name": "Electrical Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 100,
+        "degree": "B.Tech",
+        "specialization": "EE"
+      },
+      {
+        "id": 148,
+        "college_id": 26,
+        "name": "Mechanical Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 100,
+        "degree": "B.Tech",
+        "specialization": "ME"
+      },
+      {
+        "id": 151,
+        "college_id": 26,
+        "name": "M.Tech Computer Science",
+        "duration": "2 years",
+        "fees": 400000,
+        "seats": 50,
+        "degree": "M.Tech",
+        "specialization": "CSE"
+      },
+      {
+        "id": 152,
+        "college_id": 26,
+        "name": "MBA",
+        "duration": "2 years",
+        "fees": 1000000,
+        "seats": 60,
+        "degree": "MBA",
+        "specialization": "Management"
+      }
+    ],
+    "placements": [
+      {
+        "id": 78,
+        "college_id": 26,
+        "year": 2024,
+        "avg_package": 13.1,
+        "highest_package": 51.6,
+        "median_package": 9.8,
+        "placement_pct": 84.9,
+        "top_recruiters": [
+          "Flipkart",
+          "JP Morgan",
+          "Oracle",
+          "Amazon",
+          "Microsoft",
+          "Samsung",
+          "Goldman Sachs",
+          "Intel",
+          "Wipro",
+          "TCS"
+        ],
+        "students_placed": 254
+      },
+      {
+        "id": 77,
+        "college_id": 26,
+        "year": 2023,
+        "avg_package": 12.9,
+        "highest_package": 35.9,
+        "median_package": 9.7,
+        "placement_pct": 80.3,
+        "top_recruiters": [
+          "Apple",
+          "Adobe",
+          "Infosys",
+          "Goldman Sachs",
+          "Microsoft"
+        ],
+        "students_placed": 240
+      },
+      {
+        "id": 76,
+        "college_id": 26,
+        "year": 2022,
+        "avg_package": 16.9,
+        "highest_package": 56.6,
+        "median_package": 12.7,
+        "placement_pct": 78.9,
+        "top_recruiters": [
+          "Google",
+          "Amazon",
+          "Goldman Sachs",
+          "Flipkart",
+          "Samsung",
+          "Microsoft",
+          "Cisco",
+          "Walmart"
+        ],
+        "students_placed": 236
+      }
+    ],
+    "reviews": [
+      {
+        "id": 76,
+        "college_id": 26,
+        "user_name": "Rahul S.",
+        "rating": 4,
+        "title": "Great college experience",
+        "pros": "Excellent faculty, great campus",
+        "cons": "Hostel food could improve",
+        "comment": "Had an amazing 4 years here. The faculty is supportive and placements are excellent.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 77,
+        "college_id": 26,
+        "user_name": "Priya M.",
+        "rating": 4,
+        "title": "Good academics, average infra",
+        "pros": "Strong academics, good peers",
+        "cons": "Infrastructure needs upgrade",
+        "comment": "Academics are top-notch but infrastructure needs some work.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 78,
+        "college_id": 26,
+        "user_name": "Arjun K.",
+        "rating": 4,
+        "title": "Wonderful campus life",
+        "pros": "Beautiful campus, active clubs",
+        "cons": "City is a bit remote",
+        "comment": "The campus life is vibrant with many cultural and tech fests.",
+        "created_at": "2026-04-29 14:06:14"
+      }
+    ],
+    "cutoffs": [
+      {
+        "id": 91,
+        "college_id": 26,
+        "exam": "JEE Advanced",
+        "category": "General",
+        "min_rank": 1,
+        "max_rank": 1840,
+        "course": "CSE",
+        "year": 2024
+      },
+      {
+        "id": 92,
+        "college_id": 26,
+        "exam": "JEE Advanced",
+        "category": "General",
+        "min_rank": 1840,
+        "max_rank": 2340,
+        "course": "ECE",
+        "year": 2024
+      },
+      {
+        "id": 93,
+        "college_id": 26,
+        "exam": "JEE Advanced",
+        "category": "General",
+        "min_rank": 2340,
+        "max_rank": 3340,
+        "course": "ME",
+        "year": 2024
+      },
+      {
+        "id": 94,
+        "college_id": 26,
+        "exam": "JEE Advanced",
+        "category": "OBC",
+        "min_rank": 1,
+        "max_rank": 2140,
+        "course": "CSE",
+        "year": 2024
+      },
+      {
+        "id": 95,
+        "college_id": 26,
+        "exam": "JEE Advanced",
+        "category": "SC",
+        "min_rank": 1,
+        "max_rank": 2640,
+        "course": "CSE",
+        "year": 2024
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "name": "PSG College of Technology",
+    "short_name": "PSG Tech",
+    "city": "Coimbatore",
+    "state": "Tamil Nadu",
+    "type": "Autonomous",
+    "established": 1951,
+    "rating": 4,
+    "ranking": 24,
+    "description": "One of the foremost institutions of South India.",
+    "website": "https://www.psgtech.edu",
+    "image_url": null,
+    "approved_by": "AICTE, NAAC A+",
+    "campus_size": "45 acres",
+    "logo_emoji": "🏫",
+    "created_at": "2026-04-29 14:06:14",
+    "min_fees": 1300000,
+    "max_fees": 2000000,
+    "latest_avg_package": 14.9,
+    "latest_placement_pct": 82.3,
+    "review_count": 4,
+    "courses": [
+      {
+        "id": 124,
+        "college_id": 22,
+        "name": "Computer Science & Engineering",
+        "duration": "4 years",
+        "fees": 1600000,
+        "seats": 200,
+        "degree": "B.Tech",
+        "specialization": "CSE"
+      },
+      {
+        "id": 125,
+        "college_id": 22,
+        "name": "Electronics & Communication",
+        "duration": "4 years",
+        "fees": 1400000,
+        "seats": 150,
+        "degree": "B.Tech",
+        "specialization": "ECE"
+      },
+      {
+        "id": 127,
+        "college_id": 22,
+        "name": "Information Technology",
+        "duration": "4 years",
+        "fees": 1500000,
+        "seats": 100,
+        "degree": "B.Tech",
+        "specialization": "IT"
+      },
+      {
+        "id": 126,
+        "college_id": 22,
+        "name": "Mechanical Engineering",
+        "duration": "4 years",
+        "fees": 1300000,
+        "seats": 120,
+        "degree": "B.Tech",
+        "specialization": "ME"
+      },
+      {
+        "id": 128,
+        "college_id": 22,
+        "name": "MBA",
+        "duration": "2 years",
+        "fees": 2000000,
+        "seats": 80,
+        "degree": "MBA",
+        "specialization": "Management"
+      }
+    ],
+    "placements": [
+      {
+        "id": 66,
+        "college_id": 22,
+        "year": 2024,
+        "avg_package": 14.9,
+        "highest_package": 62.4,
+        "median_package": 11.2,
+        "placement_pct": 82.3,
+        "top_recruiters": [
+          "Flipkart",
+          "Google",
+          "Walmart",
+          "Deloitte",
+          "Intel",
+          "Cisco",
+          "Microsoft",
+          "Oracle",
+          "BCG",
+          "Amazon",
+          "Samsung",
+          "JP Morgan"
+        ],
+        "students_placed": 246
+      },
+      {
+        "id": 65,
+        "college_id": 22,
+        "year": 2023,
+        "avg_package": 15.3,
+        "highest_package": 57.3,
+        "median_package": 11.5,
+        "placement_pct": 86,
+        "top_recruiters": [
+          "Flipkart",
+          "Samsung",
+          "Deloitte",
+          "Intel",
+          "Google",
+          "Microsoft",
+          "Wipro"
+        ],
+        "students_placed": 258
+      },
+      {
+        "id": 64,
+        "college_id": 22,
+        "year": 2022,
+        "avg_package": 11,
+        "highest_package": 52.2,
+        "median_package": 8.3,
+        "placement_pct": 75.1,
+        "top_recruiters": [
+          "Wipro",
+          "Microsoft",
+          "Infosys",
+          "Adobe",
+          "TCS",
+          "Deloitte",
+          "JP Morgan",
+          "Amazon"
+        ],
+        "students_placed": 225
+      }
+    ],
+    "reviews": [
+      {
+        "id": 64,
+        "college_id": 22,
+        "user_name": "Rahul S.",
+        "rating": 4,
+        "title": "Great college experience",
+        "pros": "Excellent faculty, great campus",
+        "cons": "Hostel food could improve",
+        "comment": "Had an amazing 4 years here. The faculty is supportive and placements are excellent.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 65,
+        "college_id": 22,
+        "user_name": "Priya M.",
+        "rating": 4,
+        "title": "Good academics, average infra",
+        "pros": "Strong academics, good peers",
+        "cons": "Infrastructure needs upgrade",
+        "comment": "Academics are top-notch but infrastructure needs some work.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 66,
+        "college_id": 22,
+        "user_name": "Arjun K.",
+        "rating": 4,
+        "title": "Wonderful campus life",
+        "pros": "Beautiful campus, active clubs",
+        "cons": "City is a bit remote",
+        "comment": "The campus life is vibrant with many cultural and tech fests.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 67,
+        "college_id": 22,
+        "user_name": "Sneha R.",
+        "rating": 4,
+        "title": "Placement powerhouse",
+        "pros": "Amazing placements, strong alumni",
+        "cons": "High pressure environment",
+        "comment": "If you want great placements, this is the place to be.",
+        "created_at": "2026-04-29 14:06:14"
+      }
+    ],
+    "cutoffs": [
+      {
+        "id": 78,
+        "college_id": 22,
+        "exam": "JEE Main",
+        "category": "General",
+        "min_rank": 1,
+        "max_rank": 19200,
+        "course": "CSE",
+        "year": 2024
+      },
+      {
+        "id": 79,
+        "college_id": 22,
+        "exam": "JEE Main",
+        "category": "General",
+        "min_rank": 19200,
+        "max_rank": 29200,
+        "course": "ECE",
+        "year": 2024
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "name": "RVCE Bangalore",
+    "short_name": "RVCE",
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "type": "Autonomous",
+    "established": 1963,
+    "rating": 4,
+    "ranking": 25,
+    "description": "Top autonomous engineering college in Bangalore.",
+    "website": "https://rvce.edu.in",
+    "image_url": null,
+    "approved_by": "AICTE, NAAC A+",
+    "campus_size": "51 acres",
+    "logo_emoji": "🏫",
+    "created_at": "2026-04-29 14:06:14",
+    "min_fees": 1300000,
+    "max_fees": 2000000,
+    "latest_avg_package": 14,
+    "latest_placement_pct": 84.9,
+    "review_count": 3,
+    "courses": [
+      {
+        "id": 129,
+        "college_id": 23,
+        "name": "Computer Science & Engineering",
+        "duration": "4 years",
+        "fees": 1600000,
+        "seats": 200,
+        "degree": "B.Tech",
+        "specialization": "CSE"
+      },
+      {
+        "id": 130,
+        "college_id": 23,
+        "name": "Electronics & Communication",
+        "duration": "4 years",
+        "fees": 1400000,
+        "seats": 150,
+        "degree": "B.Tech",
+        "specialization": "ECE"
+      },
+      {
+        "id": 132,
+        "college_id": 23,
+        "name": "Information Technology",
+        "duration": "4 years",
+        "fees": 1500000,
+        "seats": 100,
+        "degree": "B.Tech",
+        "specialization": "IT"
+      },
+      {
+        "id": 131,
+        "college_id": 23,
+        "name": "Mechanical Engineering",
+        "duration": "4 years",
+        "fees": 1300000,
+        "seats": 120,
+        "degree": "B.Tech",
+        "specialization": "ME"
+      },
+      {
+        "id": 133,
+        "college_id": 23,
+        "name": "MBA",
+        "duration": "2 years",
+        "fees": 2000000,
+        "seats": 80,
+        "degree": "MBA",
+        "specialization": "Management"
+      }
+    ],
+    "placements": [
+      {
+        "id": 69,
+        "college_id": 23,
+        "year": 2024,
+        "avg_package": 14,
+        "highest_package": 55.2,
+        "median_package": 10.5,
+        "placement_pct": 84.9,
+        "top_recruiters": [
+          "Microsoft",
+          "Flipkart",
+          "McKinsey",
+          "Google",
+          "Apple",
+          "Infosys",
+          "Walmart",
+          "Samsung",
+          "Oracle",
+          "Amazon",
+          "BCG",
+          "JP Morgan"
+        ],
+        "students_placed": 254
+      },
+      {
+        "id": 68,
+        "college_id": 23,
+        "year": 2023,
+        "avg_package": 17.9,
+        "highest_package": 70.6,
+        "median_package": 13.4,
+        "placement_pct": 83.1,
+        "top_recruiters": [
+          "Google",
+          "Intel",
+          "Walmart",
+          "Infosys",
+          "Wipro",
+          "Adobe",
+          "Amazon"
+        ],
+        "students_placed": 249
+      },
+      {
+        "id": 67,
+        "college_id": 23,
+        "year": 2022,
+        "avg_package": 14.1,
+        "highest_package": 65.2,
+        "median_package": 10.6,
+        "placement_pct": 77.3,
+        "top_recruiters": [
+          "Walmart",
+          "Microsoft",
+          "Oracle",
+          "Amazon",
+          "Infosys",
+          "Flipkart",
+          "Goldman Sachs"
+        ],
+        "students_placed": 231
+      }
+    ],
+    "reviews": [
+      {
+        "id": 68,
+        "college_id": 23,
+        "user_name": "Rahul S.",
+        "rating": 4,
+        "title": "Great college experience",
+        "pros": "Excellent faculty, great campus",
+        "cons": "Hostel food could improve",
+        "comment": "Had an amazing 4 years here. The faculty is supportive and placements are excellent.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 69,
+        "college_id": 23,
+        "user_name": "Priya M.",
+        "rating": 4,
+        "title": "Good academics, average infra",
+        "pros": "Strong academics, good peers",
+        "cons": "Infrastructure needs upgrade",
+        "comment": "Academics are top-notch but infrastructure needs some work.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 70,
+        "college_id": 23,
+        "user_name": "Arjun K.",
+        "rating": 4,
+        "title": "Wonderful campus life",
+        "pros": "Beautiful campus, active clubs",
+        "cons": "City is a bit remote",
+        "comment": "The campus life is vibrant with many cultural and tech fests.",
+        "created_at": "2026-04-29 14:06:14"
+      }
+    ],
+    "cutoffs": [
+      {
+        "id": 80,
+        "college_id": 23,
+        "exam": "JEE Main",
+        "category": "General",
+        "min_rank": 1,
+        "max_rank": 20000,
+        "course": "CSE",
+        "year": 2024
+      },
+      {
+        "id": 81,
+        "college_id": 23,
+        "exam": "JEE Main",
+        "category": "General",
+        "min_rank": 20000,
+        "max_rank": 30000,
+        "course": "ECE",
+        "year": 2024
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "name": "IIIT Bangalore",
+    "short_name": "IIIT Bangalore",
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "type": "Deemed",
+    "established": 1999,
+    "rating": 4.4,
+    "ranking": 26,
+    "description": "Top IIIT in tech hub Bangalore.",
+    "website": "https://www.iiitb.ac.in",
+    "image_url": null,
+    "approved_by": "UGC",
+    "campus_size": "18 acres",
+    "logo_emoji": "💻",
+    "created_at": "2026-04-29 14:06:14",
+    "min_fees": 400000,
+    "max_fees": 1000000,
+    "latest_avg_package": 14.8,
+    "latest_placement_pct": 78.2,
+    "review_count": 3,
+    "courses": [
+      {
+        "id": 157,
+        "college_id": 27,
+        "name": "Chemical Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 60,
+        "degree": "B.Tech",
+        "specialization": "CH"
+      },
+      {
+        "id": 156,
+        "college_id": 27,
+        "name": "Civil Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 80,
+        "degree": "B.Tech",
+        "specialization": "CE"
+      },
+      {
+        "id": 153,
+        "college_id": 27,
+        "name": "Computer Science & Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 120,
+        "degree": "B.Tech",
+        "specialization": "CSE"
+      },
+      {
+        "id": 154,
+        "college_id": 27,
+        "name": "Electrical Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 100,
+        "degree": "B.Tech",
+        "specialization": "EE"
+      },
+      {
+        "id": 155,
+        "college_id": 27,
+        "name": "Mechanical Engineering",
+        "duration": "4 years",
+        "fees": 800000,
+        "seats": 100,
+        "degree": "B.Tech",
+        "specialization": "ME"
+      },
+      {
+        "id": 158,
+        "college_id": 27,
+        "name": "M.Tech Computer Science",
+        "duration": "2 years",
+        "fees": 400000,
+        "seats": 50,
+        "degree": "M.Tech",
+        "specialization": "CSE"
+      },
+      {
+        "id": 159,
+        "college_id": 27,
+        "name": "MBA",
+        "duration": "2 years",
+        "fees": 1000000,
+        "seats": 60,
+        "degree": "MBA",
+        "specialization": "Management"
+      }
+    ],
+    "placements": [
+      {
+        "id": 81,
+        "college_id": 27,
+        "year": 2024,
+        "avg_package": 14.8,
+        "highest_package": 40.3,
+        "median_package": 11.1,
+        "placement_pct": 78.2,
+        "top_recruiters": [
+          "Apple",
+          "Meta",
+          "Infosys",
+          "McKinsey",
+          "Deloitte",
+          "BCG"
+        ],
+        "students_placed": 234
+      },
+      {
+        "id": 80,
+        "college_id": 27,
+        "year": 2023,
+        "avg_package": 17,
+        "highest_package": 46.6,
+        "median_package": 12.8,
+        "placement_pct": 76.1,
+        "top_recruiters": [
+          "Walmart",
+          "Microsoft",
+          "Deloitte",
+          "Wipro",
+          "McKinsey"
+        ],
+        "students_placed": 228
+      },
+      {
+        "id": 79,
+        "college_id": 27,
+        "year": 2022,
+        "avg_package": 11.1,
+        "highest_package": 35.2,
+        "median_package": 8.3,
+        "placement_pct": 80.8,
+        "top_recruiters": [
+          "Meta",
+          "Microsoft",
+          "Oracle",
+          "Intel",
+          "Wipro",
+          "Amazon",
+          "Adobe",
+          "Goldman Sachs"
+        ],
+        "students_placed": 242
+      }
+    ],
+    "reviews": [
+      {
+        "id": 79,
+        "college_id": 27,
+        "user_name": "Rahul S.",
+        "rating": 4,
+        "title": "Great college experience",
+        "pros": "Excellent faculty, great campus",
+        "cons": "Hostel food could improve",
+        "comment": "Had an amazing 4 years here. The faculty is supportive and placements are excellent.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 80,
+        "college_id": 27,
+        "user_name": "Priya M.",
+        "rating": 4,
+        "title": "Good academics, average infra",
+        "pros": "Strong academics, good peers",
+        "cons": "Infrastructure needs upgrade",
+        "comment": "Academics are top-notch but infrastructure needs some work.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 81,
+        "college_id": 27,
+        "user_name": "Arjun K.",
+        "rating": 5,
+        "title": "Wonderful campus life",
+        "pros": "Beautiful campus, active clubs",
+        "cons": "City is a bit remote",
+        "comment": "The campus life is vibrant with many cultural and tech fests.",
+        "created_at": "2026-04-29 14:06:14"
+      }
+    ],
+    "cutoffs": [
+      {
+        "id": 96,
+        "college_id": 27,
+        "exam": "JEE Advanced",
+        "category": "General",
+        "min_rank": 1,
+        "max_rank": 2080,
+        "course": "CSE",
+        "year": 2024
+      },
+      {
+        "id": 97,
+        "college_id": 27,
+        "exam": "JEE Advanced",
+        "category": "General",
+        "min_rank": 2080,
+        "max_rank": 2580,
+        "course": "ECE",
+        "year": 2024
+      },
+      {
+        "id": 98,
+        "college_id": 27,
+        "exam": "JEE Advanced",
+        "category": "General",
+        "min_rank": 2580,
+        "max_rank": 3580,
+        "course": "ME",
+        "year": 2024
+      },
+      {
+        "id": 99,
+        "college_id": 27,
+        "exam": "JEE Advanced",
+        "category": "OBC",
+        "min_rank": 1,
+        "max_rank": 2380,
+        "course": "CSE",
+        "year": 2024
+      },
+      {
+        "id": 100,
+        "college_id": 27,
+        "exam": "JEE Advanced",
+        "category": "SC",
+        "min_rank": 1,
+        "max_rank": 2880,
+        "course": "CSE",
+        "year": 2024
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "name": "College of Engineering Pune",
+    "short_name": "COEP Pune",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "type": "Government",
+    "established": 1854,
+    "rating": 4.2,
+    "ranking": 27,
+    "description": "One of the oldest engineering colleges in Asia.",
+    "website": "https://www.coep.org.in",
+    "image_url": null,
+    "approved_by": "AICTE, UGC",
+    "campus_size": "25 acres",
+    "logo_emoji": "🏛️",
+    "created_at": "2026-04-29 14:06:14",
+    "min_fees": 1300000,
+    "max_fees": 2000000,
+    "latest_avg_package": 16,
+    "latest_placement_pct": 85.2,
+    "review_count": 2,
+    "courses": [
+      {
+        "id": 160,
+        "college_id": 28,
+        "name": "Computer Science & Engineering",
+        "duration": "4 years",
+        "fees": 1600000,
+        "seats": 200,
+        "degree": "B.Tech",
+        "specialization": "CSE"
+      },
+      {
+        "id": 161,
+        "college_id": 28,
+        "name": "Electronics & Communication",
+        "duration": "4 years",
+        "fees": 1400000,
+        "seats": 150,
+        "degree": "B.Tech",
+        "specialization": "ECE"
+      },
+      {
+        "id": 163,
+        "college_id": 28,
+        "name": "Information Technology",
+        "duration": "4 years",
+        "fees": 1500000,
+        "seats": 100,
+        "degree": "B.Tech",
+        "specialization": "IT"
+      },
+      {
+        "id": 162,
+        "college_id": 28,
+        "name": "Mechanical Engineering",
+        "duration": "4 years",
+        "fees": 1300000,
+        "seats": 120,
+        "degree": "B.Tech",
+        "specialization": "ME"
+      },
+      {
+        "id": 164,
+        "college_id": 28,
+        "name": "MBA",
+        "duration": "2 years",
+        "fees": 2000000,
+        "seats": 80,
+        "degree": "MBA",
+        "specialization": "Management"
+      }
+    ],
+    "placements": [
+      {
+        "id": 84,
+        "college_id": 28,
+        "year": 2024,
+        "avg_package": 16,
+        "highest_package": 65.9,
+        "median_package": 12,
+        "placement_pct": 85.2,
+        "top_recruiters": [
+          "BCG",
+          "Apple",
+          "JP Morgan",
+          "Microsoft",
+          "Flipkart",
+          "Goldman Sachs",
+          "Google",
+          "Amazon",
+          "Adobe",
+          "McKinsey",
+          "Meta",
+          "Deloitte"
+        ],
+        "students_placed": 255
+      },
+      {
+        "id": 83,
+        "college_id": 28,
+        "year": 2023,
+        "avg_package": 13.4,
+        "highest_package": 35.2,
+        "median_package": 10.1,
+        "placement_pct": 89.5,
+        "top_recruiters": [
+          "Goldman Sachs",
+          "Google",
+          "JP Morgan",
+          "Oracle",
+          "TCS",
+          "Intel",
+          "Cisco",
+          "Infosys"
+        ],
+        "students_placed": 268
+      },
+      {
+        "id": 82,
+        "college_id": 28,
+        "year": 2022,
+        "avg_package": 13.5,
+        "highest_package": 41.7,
+        "median_package": 10.1,
+        "placement_pct": 85,
+        "top_recruiters": [
+          "Flipkart",
+          "Infosys",
+          "Google",
+          "Wipro",
+          "Intel"
+        ],
+        "students_placed": 254
+      }
+    ],
+    "reviews": [
+      {
+        "id": 82,
+        "college_id": 28,
+        "user_name": "Rahul S.",
+        "rating": 4,
+        "title": "Great college experience",
+        "pros": "Excellent faculty, great campus",
+        "cons": "Hostel food could improve",
+        "comment": "Had an amazing 4 years here. The faculty is supportive and placements are excellent.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 83,
+        "college_id": 28,
+        "user_name": "Priya M.",
+        "rating": 4,
+        "title": "Good academics, average infra",
+        "pros": "Strong academics, good peers",
+        "cons": "Infrastructure needs upgrade",
+        "comment": "Academics are top-notch but infrastructure needs some work.",
+        "created_at": "2026-04-29 14:06:14"
+      }
+    ],
+    "cutoffs": [
+      {
+        "id": 101,
+        "college_id": 28,
+        "exam": "JEE Main",
+        "category": "General",
+        "min_rank": 1,
+        "max_rank": 21600,
+        "course": "CSE",
+        "year": 2024
+      },
+      {
+        "id": 102,
+        "college_id": 28,
+        "exam": "JEE Main",
+        "category": "General",
+        "min_rank": 21600,
+        "max_rank": 31600,
+        "course": "ECE",
+        "year": 2024
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Amity University",
+    "short_name": "Amity Noida",
+    "city": "Noida",
+    "state": "Uttar Pradesh",
+    "type": "Private",
+    "established": 2005,
+    "rating": 3.6,
+    "ranking": 35,
+    "description": "Large private university with diverse programs.",
+    "website": "https://www.amity.edu",
+    "image_url": null,
+    "approved_by": "UGC, NAAC A+",
+    "campus_size": "1000 acres",
+    "logo_emoji": "⭐",
+    "created_at": "2026-04-29 14:06:14",
+    "min_fees": 1300000,
+    "max_fees": 2000000,
+    "latest_avg_package": 7.2,
+    "latest_placement_pct": 67,
+    "review_count": 3,
+    "courses": [
+      {
+        "id": 165,
+        "college_id": 29,
+        "name": "Computer Science & Engineering",
+        "duration": "4 years",
+        "fees": 1600000,
+        "seats": 200,
+        "degree": "B.Tech",
+        "specialization": "CSE"
+      },
+      {
+        "id": 166,
+        "college_id": 29,
+        "name": "Electronics & Communication",
+        "duration": "4 years",
+        "fees": 1400000,
+        "seats": 150,
+        "degree": "B.Tech",
+        "specialization": "ECE"
+      },
+      {
+        "id": 168,
+        "college_id": 29,
+        "name": "Information Technology",
+        "duration": "4 years",
+        "fees": 1500000,
+        "seats": 100,
+        "degree": "B.Tech",
+        "specialization": "IT"
+      },
+      {
+        "id": 167,
+        "college_id": 29,
+        "name": "Mechanical Engineering",
+        "duration": "4 years",
+        "fees": 1300000,
+        "seats": 120,
+        "degree": "B.Tech",
+        "specialization": "ME"
+      },
+      {
+        "id": 169,
+        "college_id": 29,
+        "name": "MBA",
+        "duration": "2 years",
+        "fees": 2000000,
+        "seats": 80,
+        "degree": "MBA",
+        "specialization": "Management"
+      }
+    ],
+    "placements": [
+      {
+        "id": 87,
+        "college_id": 29,
+        "year": 2024,
+        "avg_package": 7.2,
+        "highest_package": 36.4,
+        "median_package": 5.4,
+        "placement_pct": 67,
+        "top_recruiters": [
+          "Intel",
+          "Adobe",
+          "Google",
+          "Microsoft",
+          "Apple"
+        ],
+        "students_placed": 201
+      },
+      {
+        "id": 86,
+        "college_id": 29,
+        "year": 2023,
+        "avg_package": 8.3,
+        "highest_package": 34.9,
+        "median_package": 6.2,
+        "placement_pct": 62.1,
+        "top_recruiters": [
+          "BCG",
+          "Walmart",
+          "JP Morgan",
+          "Google",
+          "Adobe",
+          "Flipkart",
+          "Cisco",
+          "Intel",
+          "Goldman Sachs",
+          "Infosys",
+          "Amazon",
+          "Samsung"
+        ],
+        "students_placed": 186
+      },
+      {
+        "id": 85,
+        "college_id": 29,
+        "year": 2022,
+        "avg_package": 9.8,
+        "highest_package": 38.3,
+        "median_package": 7.4,
+        "placement_pct": 64.3,
+        "top_recruiters": [
+          "Apple",
+          "BCG",
+          "Cisco",
+          "Flipkart",
+          "Intel",
+          "Microsoft",
+          "Google"
+        ],
+        "students_placed": 192
+      }
+    ],
+    "reviews": [
+      {
+        "id": 84,
+        "college_id": 29,
+        "user_name": "Rahul S.",
+        "rating": 4,
+        "title": "Great college experience",
+        "pros": "Excellent faculty, great campus",
+        "cons": "Hostel food could improve",
+        "comment": "Had an amazing 4 years here. The faculty is supportive and placements are excellent.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 85,
+        "college_id": 29,
+        "user_name": "Priya M.",
+        "rating": 3,
+        "title": "Good academics, average infra",
+        "pros": "Strong academics, good peers",
+        "cons": "Infrastructure needs upgrade",
+        "comment": "Academics are top-notch but infrastructure needs some work.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 86,
+        "college_id": 29,
+        "user_name": "Arjun K.",
+        "rating": 3,
+        "title": "Wonderful campus life",
+        "pros": "Beautiful campus, active clubs",
+        "cons": "City is a bit remote",
+        "comment": "The campus life is vibrant with many cultural and tech fests.",
+        "created_at": "2026-04-29 14:06:14"
+      }
+    ],
+    "cutoffs": [
+      {
+        "id": 103,
+        "college_id": 29,
+        "exam": "JEE Main",
+        "category": "General",
+        "min_rank": 1,
+        "max_rank": 28000,
+        "course": "CSE",
+        "year": 2024
+      },
+      {
+        "id": 104,
+        "college_id": 29,
+        "exam": "JEE Main",
+        "category": "General",
+        "min_rank": 28000,
+        "max_rank": 38000,
+        "course": "ECE",
+        "year": 2024
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "name": "LPU Jalandhar",
+    "short_name": "LPU",
+    "city": "Jalandhar",
+    "state": "Punjab",
+    "type": "Private",
+    "established": 2005,
+    "rating": 3.5,
+    "ranking": 40,
+    "description": "Largest single-campus university in India.",
+    "website": "https://www.lpu.in",
+    "image_url": null,
+    "approved_by": "UGC, NAAC",
+    "campus_size": "600 acres",
+    "logo_emoji": "⭐",
+    "created_at": "2026-04-29 14:06:14",
+    "min_fees": 1300000,
+    "max_fees": 2000000,
+    "latest_avg_package": 5.7,
+    "latest_placement_pct": 69.2,
+    "review_count": 4,
+    "courses": [
+      {
+        "id": 170,
+        "college_id": 30,
+        "name": "Computer Science & Engineering",
+        "duration": "4 years",
+        "fees": 1600000,
+        "seats": 200,
+        "degree": "B.Tech",
+        "specialization": "CSE"
+      },
+      {
+        "id": 171,
+        "college_id": 30,
+        "name": "Electronics & Communication",
+        "duration": "4 years",
+        "fees": 1400000,
+        "seats": 150,
+        "degree": "B.Tech",
+        "specialization": "ECE"
+      },
+      {
+        "id": 173,
+        "college_id": 30,
+        "name": "Information Technology",
+        "duration": "4 years",
+        "fees": 1500000,
+        "seats": 100,
+        "degree": "B.Tech",
+        "specialization": "IT"
+      },
+      {
+        "id": 172,
+        "college_id": 30,
+        "name": "Mechanical Engineering",
+        "duration": "4 years",
+        "fees": 1300000,
+        "seats": 120,
+        "degree": "B.Tech",
+        "specialization": "ME"
+      },
+      {
+        "id": 174,
+        "college_id": 30,
+        "name": "MBA",
+        "duration": "2 years",
+        "fees": 2000000,
+        "seats": 80,
+        "degree": "MBA",
+        "specialization": "Management"
+      }
+    ],
+    "placements": [
+      {
+        "id": 90,
+        "college_id": 30,
+        "year": 2024,
+        "avg_package": 5.7,
+        "highest_package": 31,
+        "median_package": 4.3,
+        "placement_pct": 69.2,
+        "top_recruiters": [
+          "Apple",
+          "Meta",
+          "McKinsey",
+          "Intel",
+          "Walmart",
+          "JP Morgan",
+          "Amazon",
+          "Cisco"
+        ],
+        "students_placed": 207
+      },
+      {
+        "id": 89,
+        "college_id": 30,
+        "year": 2023,
+        "avg_package": 7.8,
+        "highest_package": 41.3,
+        "median_package": 5.9,
+        "placement_pct": 78.2,
+        "top_recruiters": [
+          "Intel",
+          "Flipkart",
+          "McKinsey",
+          "Microsoft",
+          "Amazon",
+          "Deloitte",
+          "JP Morgan",
+          "Meta",
+          "Infosys",
+          "Samsung"
+        ],
+        "students_placed": 234
+      },
+      {
+        "id": 88,
+        "college_id": 30,
+        "year": 2022,
+        "avg_package": 6.5,
+        "highest_package": 34.5,
+        "median_package": 4.9,
+        "placement_pct": 72.1,
+        "top_recruiters": [
+          "Samsung",
+          "Meta",
+          "Infosys",
+          "JP Morgan",
+          "Adobe",
+          "Amazon",
+          "Deloitte"
+        ],
+        "students_placed": 216
+      }
+    ],
+    "reviews": [
+      {
+        "id": 87,
+        "college_id": 30,
+        "user_name": "Rahul S.",
+        "rating": 3,
+        "title": "Great college experience",
+        "pros": "Excellent faculty, great campus",
+        "cons": "Hostel food could improve",
+        "comment": "Had an amazing 4 years here. The faculty is supportive and placements are excellent.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 88,
+        "college_id": 30,
+        "user_name": "Priya M.",
+        "rating": 3,
+        "title": "Good academics, average infra",
+        "pros": "Strong academics, good peers",
+        "cons": "Infrastructure needs upgrade",
+        "comment": "Academics are top-notch but infrastructure needs some work.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 89,
+        "college_id": 30,
+        "user_name": "Arjun K.",
+        "rating": 4,
+        "title": "Wonderful campus life",
+        "pros": "Beautiful campus, active clubs",
+        "cons": "City is a bit remote",
+        "comment": "The campus life is vibrant with many cultural and tech fests.",
+        "created_at": "2026-04-29 14:06:14"
+      },
+      {
+        "id": 90,
+        "college_id": 30,
+        "user_name": "Sneha R.",
+        "rating": 4,
+        "title": "Placement powerhouse",
+        "pros": "Amazing placements, strong alumni",
+        "cons": "High pressure environment",
+        "comment": "If you want great placements, this is the place to be.",
+        "created_at": "2026-04-29 14:06:14"
+      }
+    ],
+    "cutoffs": [
+      {
+        "id": 105,
+        "college_id": 30,
+        "exam": "JEE Main",
+        "category": "General",
+        "min_rank": 1,
+        "max_rank": 32000,
+        "course": "CSE",
+        "year": 2024
+      },
+      {
+        "id": 106,
+        "college_id": 30,
+        "exam": "JEE Main",
+        "category": "General",
+        "min_rank": 32000,
+        "max_rank": 42000,
+        "course": "ECE",
+        "year": 2024
+      }
+    ]
+  }
+]

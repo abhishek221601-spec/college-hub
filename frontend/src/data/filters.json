@@ -1,0 +1,39 @@
+{
+  "states": [
+    "Assam",
+    "Delhi",
+    "Karnataka",
+    "Kerala",
+    "Maharashtra",
+    "Odisha",
+    "Punjab",
+    "Rajasthan",
+    "Tamil Nadu",
+    "Telangana",
+    "Uttar Pradesh",
+    "Uttarakhand",
+    "West Bengal"
+  ],
+  "types": [
+    "Autonomous",
+    "Deemed",
+    "Government",
+    "Private"
+  ],
+  "degrees": [
+    "B.E.",
+    "B.Tech",
+    "M.E.",
+    "M.Tech",
+    "MBA"
+  ],
+  "exams": [
+    "JEE Advanced",
+    "JEE Main"
+  ],
+  "categories": [
+    "General",
+    "OBC",
+    "SC"
+  ]
+}

@@ -1,4 +1,4 @@
-const API_URL = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:4000/api';
+const API_URL = process.env.NEXT_PUBLIC_API_URL || '/api';
 
 export async function apiFetch(path: string, options?: RequestInit) {
   const res = await fetch(`${API_URL}${path}`, {
@@ -21,5 +21,5 @@ export const api = {
   getFilters: () => apiFetch('/colleges/filters'),
   compareColleges: (ids: number[]) => apiFetch('/compare', { method: 'POST', body: JSON.stringify({ ids }) }),
   predict: (exam: string, rank: number, category: string) => apiFetch('/predict', { method: 'POST', body: JSON.stringify({ exam, rank, category }) }),
-  getPredictorOptions: () => apiFetch('/predict/options'),
+  getPredictorOptions: () => apiFetch('/predict'),
 };
